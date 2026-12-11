@@ -1,0 +1,29 @@
+# Copy to profiles.yml (or set DBT_PROFILES_DIR to this directory).
+# Every credential comes from the environment. Nothing secret lives here.
+emadw:
+  target: "{{ env_var('DBT_TARGET', 'dev') }}"
+  outputs:
+    dev:
+      type: snowflake
+      account: "{{ env_var('SNOWFLAKE_ACCOUNT') }}"
+      user: "{{ env_var('SNOWFLAKE_USER') }}"
+      password: "{{ env_var('SNOWFLAKE_PASSWORD') }}"
+      role: "{{ env_var('SNOWFLAKE_ROLE', 'EMADW_ROLE') }}"
+      warehouse: "{{ env_var('SNOWFLAKE_WAREHOUSE', 'EMADW_WH') }}"
+      database: "{{ env_var('SNOWFLAKE_DATABASE', 'EDUCATION_DW_DEV') }}"
+      schema: PUBLIC
+      threads: 8
+      client_session_keep_alive: false
+      query_tag: emadw_dev
+    prod:
+      type: snowflake
+      account: "{{ env_var('SNOWFLAKE_ACCOUNT') }}"
+      user: "{{ env_var('SNOWFLAKE_USER') }}"
+      password: "{{ env_var('SNOWFLAKE_PASSWORD') }}"
+      role: "{{ env_var('SNOWFLAKE_ROLE', 'EMADW_ROLE') }}"
+      warehouse: "{{ env_var('SNOWFLAKE_WAREHOUSE', 'EMADW_WH') }}"
+      database: "{{ env_var('SNOWFLAKE_DATABASE', 'EDUCATION_DW_DEV') }}"
+      schema: PUBLIC
+      threads: 16
+      client_session_keep_alive: false
+      query_tag: emadw_prod

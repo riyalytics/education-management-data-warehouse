@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Warehouse artifacts
+*.duckdb
+*.duckdb.wal
+data/raw/
+data/warehouse/
+
+# dbt
+target/
+dbt_packages/
+logs/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# dbt local profile (contains no secrets but is machine-specific)
+profiles.yml
+
+# dbt local artifacts
+.user.yml
+logs/
+target/

@@ -1,0 +1,45 @@
+name: emadw
+version: "1.0.0"
+config-version: 2
+
+profile: emadw
+
+model-paths: ["dbt/models"]
+snapshot-paths: ["dbt/snapshots"]
+test-paths: ["dbt/tests"]
+macro-paths: ["dbt/macros"]
+seed-paths: ["dbt/seeds"]
+analysis-paths: ["dbt/analyses"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  emadw:
+    +persist_docs:
+      relation: true
+      columns: true
+    staging:
+      +schema: STAGING
+      +materialized: view
+    intermediate:
+      +schema: STAGING
+      +materialized: view
+    marts:
+      +schema: CORE
+      +materialized: table
+    analytics:
+      +schema: ANALYTICS
+      +materialized: table
+    reporting:
+      +schema: REPORTING
+      +materialized: view
+
+snapshots:
+  emadw:
+    +schema: CORE
+    +target_schema: CORE
+
+vars:
+  date_spine_start: "2019-01-01"
+  date_spine_end: "2028-12-31"
+  attendance_threshold_pct: 75
