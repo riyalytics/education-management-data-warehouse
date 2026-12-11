@@ -1,0 +1,107 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  unit-tests:
+    name: Unit tests (no Snowflake)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Generate a fast synthetic extract set
+        run: python -m python.generators.run_all --fast
+      - name: Validate extract contracts
+        run: python -m python.ingestion.loader --validate-only
+      - name: Run unit tests
+        run: python -m pytest tests -v
+      - name: Regenerate SQL artefacts and check they are in sync
+        run: |
+          python -m python.utils.generate_ddl
+          python -m python.utils.generate_staging
+          python -m python.utils.generate_dictionary
+          git diff --exit-code -- snowflake/03_raw_tables dbt/models/staging documentation/data_dictionary.md
+
+  dbt-parse:
+    name: dbt parse + manifest (no credentials)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Dummy profile
+        run: |
+          mkdir -p ~/.dbt
+          cat > ~/.dbt/profiles.yml <<'YAML'
+          emadw:
+            target: dev
+            outputs:
+              dev:
+                type: snowflake
+                account: dummy
+                user: dummy
+                password: dummy
+                role: dummy
+                warehouse: dummy
+                database: dummy
+                schema: PUBLIC
+                threads: 1
+          YAML
+      - name: dbt parse
+        run: dbt parse
+      - name: dbt ls
+        run: dbt ls --resource-type model --output name | sort
+
+  integration:
+    name: Integration (live Snowflake)
+    runs-on: ubuntu-latest
+    if: github.event_name == 'workflow_dispatch'
+    needs: [unit-tests, dbt-parse]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Generate
+        run: python -m python.generators.run_all --fast
+      - name: Provision Snowflake
+        env: &sf
+          SNOWFLAKE_ACCOUNT: ${{ secrets.SNOWFLAKE_ACCOUNT }}
+          SNOWFLAKE_USER: ${{ secrets.SNOWFLAKE_USER }}
+          SNOWFLAKE_PASSWORD: ${{ secrets.SNOWFLAKE_PASSWORD }}
+          SNOWFLAKE_ROLE: ${{ secrets.SNOWFLAKE_ROLE }}
+          SNOWFLAKE_WAREHOUSE: ${{ secrets.SNOWFLAKE_WAREHOUSE }}
+          SNOWFLAKE_DATABASE: ${{ secrets.SNOWFLAKE_DATABASE }}
+        run: |
+          python -m python.utils.run_sql \
+            snowflake/01_environment_setup/*.sql \
+            snowflake/02_database_schemas/*.sql \
+            snowflake/04_file_formats_stages/*.sql \
+            snowflake/05_data_loading/01_load_audit.sql \
+            snowflake/03_raw_tables/01_create_raw_tables.sql
+      - name: Load RAW
+        env: *sf
+        run: python -m python.ingestion.loader
+      - name: dbt build
+        env: *sf
+        run: |
+          cp profiles.yml.example profiles.yml
+          dbt run --select staging --profiles-dir .
+          dbt snapshot --profiles-dir .
+          dbt build --profiles-dir .
