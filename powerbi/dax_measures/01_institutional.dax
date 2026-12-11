@@ -1,0 +1,46 @@
+// =====================================================================
+// Dashboard 1 — Institutional Management
+// Source tables: DIM_INSTITUTION, DIM_CAMPUS, DIM_STUDENT, DIM_FACULTY
+// =====================================================================
+
+Total Institutions =
+DISTINCTCOUNT ( DIM_INSTITUTION[institution_id] )
+
+Total Campuses =
+DISTINCTCOUNT ( DIM_CAMPUS[campus_id] )
+
+Total Students =
+CALCULATE (
+    DISTINCTCOUNT ( DIM_STUDENT[student_id] ),
+    DIM_STUDENT[is_current] = TRUE ()
+)
+
+Total Faculty =
+CALCULATE (
+    DISTINCTCOUNT ( DIM_FACULTY[faculty_id] ),
+    DIM_FACULTY[is_active] = TRUE ()
+)
+
+Institutions by Type =
+CONCATENATEX (
+    VALUES ( DIM_INSTITUTION[institution_type] ),
+    DIM_INSTITUTION[institution_type] & " (" &
+        CALCULATE ( DISTINCTCOUNT ( DIM_INSTITUTION[institution_id] ) ) & ")",
+    ", "
+)
+
+Student Population YoY % =
+VAR CurrentYear = [Total Students]
+VAR PriorYear =
+    CALCULATE ( [Total Students], DATEADD ( DIM_DATE[date_day], -1, YEAR ) )
+RETURN
+    DIVIDE ( CurrentYear - PriorYear, PriorYear )
+
+Campus Utilisation % =
+DIVIDE (
+    CALCULATE ( DISTINCTCOUNT ( FACT_ENROLMENT[student_id] ) ),
+    SUM ( DIM_CAMPUS[capacity] )
+)
+
+Students per Campus =
+DIVIDE ( [Total Students], [Total Campuses], 0 )

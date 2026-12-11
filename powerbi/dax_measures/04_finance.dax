@@ -1,0 +1,55 @@
+// =====================================================================
+// Dashboard 4 — Finance and Fee Management
+// Source tables: FACT_FEE_TRANSACTIONS, DIM_FEE_TYPE, DIM_PAYMENT_METHOD
+// =====================================================================
+
+Total Fee Due =
+SUM ( FACT_FEE_TRANSACTIONS[amount_due] )
+
+Total Fee Collected =
+SUM ( FACT_FEE_TRANSACTIONS[amount_paid] )
+
+Total Outstanding =
+SUM ( FACT_FEE_TRANSACTIONS[outstanding_amount] )
+
+Collection Percentage % =
+DIVIDE ( [Total Fee Collected], [Total Fee Due] )
+
+Total Refunds =
+CALCULATE (
+    SUM ( FACT_FEE_TRANSACTIONS[amount_paid] ),
+    FACT_FEE_TRANSACTIONS[payment_status] = "REFUNDED"
+)
+
+Scholarship Amount =
+SUM ( FACT_FEE_TRANSACTIONS[scholarship_amount] )
+
+Scholarship Utilisation % =
+DIVIDE (
+    SUM ( FACT_FEE_TRANSACTIONS[scholarship_amount] ),
+    [Total Fee Due]
+)
+
+Monthly Collection =
+CALCULATE (
+    [Total Fee Collected],
+    DATESMTD ( DIM_DATE[date_day] )
+)
+
+Running Total Collection =
+CALCULATE (
+    [Total Fee Collected],
+    FILTER (
+        ALLSELECTED ( DIM_DATE[date_day] ),
+        DIM_DATE[date_day] <= MAX ( DIM_DATE[date_day] )
+    )
+)
+
+Digital Payment Share % =
+DIVIDE (
+    CALCULATE (
+        [Total Fee Collected],
+        DIM_PAYMENT_METHOD[payment_channel] = "Digital"
+    ),
+    [Total Fee Collected]
+)

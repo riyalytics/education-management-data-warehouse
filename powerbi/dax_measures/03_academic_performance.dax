@@ -1,0 +1,46 @@
+// =====================================================================
+// Dashboard 3 — Academic Performance
+// Source tables: FACT_EXAM_RESULTS, FACT_ATTENDANCE, FACT_STUDENT_PERFORMANCE
+// =====================================================================
+
+Average Attendance % =
+AVERAGE ( FACT_STUDENT_PERFORMANCE[attendance_pct] )
+
+Average Marks =
+CALCULATE (
+    AVERAGE ( FACT_EXAM_RESULTS[score_pct] ),
+    FACT_EXAM_RESULTS[is_valid_score] = 1
+)
+
+Pass Percentage % =
+DIVIDE (
+    SUM ( FACT_EXAM_RESULTS[pass_count] ),
+    COUNTROWS ( FACT_EXAM_RESULTS )
+)
+
+Failure Percentage % =
+1 - [Pass Percentage %]
+
+Average CGPA =
+AVERAGE ( FACT_STUDENT_PERFORMANCE[gpa] )
+
+Students Below Attendance Threshold =
+CALCULATE (
+    DISTINCTCOUNT ( FACT_STUDENT_PERFORMANCE[student_id] ),
+    FACT_STUDENT_PERFORMANCE[attendance_pct] < 75
+)
+
+Pass Rate Rank in Department =
+RANKX (
+    ALLSELECTED ( DIM_DEPARTMENT[department_name] ),
+    [Pass Percentage %],
+    ,
+    DESC,
+    DENSE
+)
+
+Pass Rate 3-Term Moving Average =
+AVERAGEX (
+    DATESINPERIOD ( DIM_DATE[date_day], MAX ( DIM_DATE[date_day] ), -3, MONTH ),
+    [Pass Percentage %]
+)

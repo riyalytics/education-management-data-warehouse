@@ -1,0 +1,42 @@
+// =====================================================================
+// Dashboard 5 — Faculty and Operations
+// Source tables: DIM_EMPLOYEE, FACT_FACULTY_ATTENDANCE,
+//                FACT_INVENTORY_MOVEMENTS, FACT_HOSTEL_OCCUPANCY
+// =====================================================================
+
+Total Employees =
+COUNTROWS ( DIM_EMPLOYEE )
+
+Faculty Strength =
+CALCULATE ( COUNTROWS ( DIM_FACULTY ), DIM_FACULTY[is_active] = TRUE () )
+
+Faculty Attendance % =
+DIVIDE (
+    SUM ( FACT_FACULTY_ATTENDANCE[present_days] ),
+    SUM ( FACT_FACULTY_ATTENDANCE[attendance_days] )
+)
+
+Student to Faculty Ratio =
+DIVIDE ( [Total Students], [Faculty Strength] )
+
+Inventory Purchase Value =
+SUM ( FACT_INVENTORY_MOVEMENTS[purchase_value] )
+
+Inventory Utilisation % =
+DIVIDE (
+    SUM ( FACT_INVENTORY_MOVEMENTS[issued_quantity] ),
+    SUM ( FACT_INVENTORY_MOVEMENTS[issued_quantity] )
+      + SUM ( FACT_INVENTORY_MOVEMENTS[quantity] )
+)
+
+Hostel Occupancy % =
+DIVIDE (
+    SUM ( FACT_HOSTEL_OCCUPANCY[occupied_count] ),
+    SUM ( FACT_HOSTEL_OCCUPANCY[allocation_count] )
+)
+
+Average Teaching Load =
+DIVIDE (
+    SUM ( FACT_FACULTY_ATTENDANCE[classes_taken] ),
+    DISTINCTCOUNT ( FACT_FACULTY_ATTENDANCE[employee_id] )
+)

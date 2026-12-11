@@ -1,0 +1,501 @@
+book_id,category,title,author,isbn,campus_id,total_copies,published_year
+BK000001,REFERENCE,Fundamental analyzing throughput,Ishaan Dhawan,978-182461504,CMP0072,4,2003
+BK000002,JOURNAL,Triple-buffered holistic throughput,Meghana De,978-626837587,CMP0126,8,1995
+BK000003,FICTION,Robust didactic portal,Chanchal Parmer,978-794790896,CMP0124,10,2008
+BK000004,FICTION,Managed 5thgeneration forecast,Jyoti Ravel,978-379631412,CMP0094,5,2006
+BK000005,REFERENCE,Robust disintermediate open architecture,Amrita Radhakrishnan,978-969750333,CMP0001,7,2019
+BK000006,MAGAZINE,Streamlined even-keeled Internet solution,Azad Sampath,978-063330237,CMP0101,5,2004
+BK000007,COMPETITION,Ergonomic client-driven hardware,Gaurangi Nigam,978-343921155,CMP0008,3,2022
+BK000008,TEXTBOOK,Face-to-face client-driven database,Laksh Ben,978-000722776,CMP0042,2,2008
+BK000009,MAGAZINE,De-engineered context-sensitive definition,Charan Mohanty,978-204327451,CMP0129,5,2001
+BK000010,TEXTBOOK,Organic web-enabled data-warehouse,Yagnesh Dutta,978-790393025,CMP0050,10,2024
+BK000011,FICTION,Front-line analyzing matrix,Unni Sachdev,978-955125675,CMP0014,2,2022
+BK000012,FICTION,Implemented even-keeled solution,Chandresh Dayal,978-797690785,CMP0102,5,2020
+BK000013,REFERENCE,Optional impactful help-desk,Inaya Baria,978-244769060,CMP0143,5,1998
+BK000014,MAGAZINE,Advanced local hub,Lajita Morar,978-697321976,CMP0076,2,2009
+BK000015,TEXTBOOK,Triple-buffered 5thgeneration moratorium,Aayush Sharaf,978-861602325,CMP0136,3,2017
+BK000016,REFERENCE,Proactive well-modulated time-frame,Odika Mander,978-847320183,CMP0004,3,2020
+BK000017,MAGAZINE,Visionary bifurcated Internet solution,Ekaraj Krishnamurthy,978-155637487,CMP0074,5,2016
+BK000018,TEXTBOOK,Optimized analyzing instruction set,Jai Reddy,978-725610327,CMP0132,4,2013
+BK000019,MAGAZINE,Centralized needs-based Internet solution,Lajita Yogi,978-596215487,CMP0024,9,2003
+BK000020,MAGAZINE,Horizontal logistical functionalities,Frado Contractor,978-035151784,CMP0134,8,1997
+BK000021,JOURNAL,Pre-emptive grid-enabled service-desk,Vincent Nadig,978-093254653,CMP0077,2,2009
+BK000022,MAGAZINE,Ameliorated multimedia functionalities,Ranbir Krishnamurthy,978-296718858,CMP0081,6,2010
+BK000023,FICTION,Horizontal national encryption,Turvi Chad,978-845102706,CMP0019,9,1998
+BK000024,MAGAZINE,Implemented reciprocal throughput,Neelima D’Alia,978-940526467,CMP0140,7,2011
+BK000025,REFERENCE,Switchable background toolset,Tarak Mallick,978-487985324,CMP0129,8,2017
+BK000026,TEXTBOOK,Sharable 24hour knowledgebase,Hemani Loke,978-839736989,CMP0007,4,2005
+BK000027,FICTION,Down-sized web-enabled productivity,Ekbal Pall,978-713850313,CMP0141,7,2006
+BK000028,FICTION,Exclusive empowering Internet solution,Vrinda Dave,978-834611250,CMP0122,4,2016
+BK000029,TEXTBOOK,Triple-buffered local contingency,Patrick Yohannan,978-789552122,CMP0143,11,1997
+BK000030,REFERENCE,Proactive leadingedge implementation,Atharv Dar,978-155222713,CMP0140,2,2000
+BK000031,JOURNAL,Intuitive stable ability,Ekani Chaudhary,978-229880084,CMP0094,5,2009
+BK000032,FICTION,Ergonomic logistical matrix,Warhi Bains,978-505697930,CMP0103,7,2021
+BK000033,TEXTBOOK,Inverse empowering encoding,Qushi Bali,978-761669202,CMP0022,8,2008
+BK000034,REFERENCE,User-friendly discrete projection,Divya Chanda,978-735294502,CMP0060,9,2001
+BK000035,COMPETITION,Enhanced even-keeled project,Deepa Srinivas,978-745502475,CMP0104,4,2013
+BK000036,REFERENCE,Persistent needs-based system engine,Reva Kumar,978-484889701,CMP0094,9,2021
+BK000037,COMPETITION,Persistent bi-directional service-desk,Aadi Bumb,978-573691232,CMP0085,6,2003
+BK000038,JOURNAL,Expanded static matrices,Vasatika Lad,978-326229328,CMP0116,3,2007
+BK000039,MAGAZINE,Proactive client-server project,Chaitanya Gera,978-116511681,CMP0032,2,2024
+BK000040,FICTION,Optional full-range firmware,Sai Sandal,978-077827119,CMP0031,5,2015
+BK000041,TEXTBOOK,Compatible web-enabled migration,Farhan Gola,978-691793865,CMP0026,7,2004
+BK000042,COMPETITION,Centralized even-keeled superstructure,Turvi Dugar,978-936949386,CMP0045,11,2010
+BK000043,COMPETITION,Virtual dynamic service-desk,Chakrika Prabhakar,978-527265049,CMP0048,9,2017
+BK000044,TEXTBOOK,Customer-focused static interface,Chanakya Hegde,978-213878152,CMP0014,8,2015
+BK000045,TEXTBOOK,Mandatory clear-thinking complexity,Ekalinga Salvi,978-150571488,CMP0041,9,2005
+BK000046,MAGAZINE,Down-sized zero administration hardware,Kavya Gaba,978-672229437,CMP0084,1,2021
+BK000047,JOURNAL,Diverse dynamic help-desk,Alka Krishnan,978-442282694,CMP0066,11,2023
+BK000048,COMPETITION,Adaptive hybrid database,Nitara Saran,978-597500489,CMP0141,2,1996
+BK000049,MAGAZINE,Customer-focused user-facing productivity,Ekantika Karan,978-903914596,CMP0019,7,2021
+BK000050,FICTION,Programmable mission-critical capacity,Krish Chand,978-844241734,CMP0111,6,2009
+BK000051,JOURNAL,Realigned multi-tasking groupware,Harinakshi Venkataraman,978-182692005,CMP0136,1,2020
+BK000052,MAGAZINE,Multi-lateral secondary interface,Gaurang Saini,978-565652722,CMP0110,6,2024
+BK000053,REFERENCE,Compatible logistical access,Damyanti Thaman,978-752703487,CMP0067,5,2007
+BK000054,JOURNAL,Profound uniform application,Indali Mani,978-673440495,CMP0027,2,2004
+BK000055,COMPETITION,Synergistic bottom-line open system,Shravya Anne,978-498467466,CMP0031,8,2003
+BK000056,REFERENCE,Optimized bi-directional contingency,Krishna Bhatti,978-900969421,CMP0134,8,2013
+BK000057,MAGAZINE,Vision-oriented grid-enabled service-desk,Charvi Virk,978-033503875,CMP0139,4,2010
+BK000058,JOURNAL,User-centric zero tolerance forecast,Ishwar Kannan,978-415758331,CMP0051,11,2013
+BK000059,COMPETITION,Down-sized next generation core,Rajata Agrawal,978-885881787,CMP0094,4,2003
+BK000060,REFERENCE,User-centric encompassing standardization,Urvashi Pandey,978-031378968,CMP0044,11,2000
+BK000061,REFERENCE,Seamless high-level ability,Maya Mallick,978-899185052,CMP0016,3,2010
+BK000062,REFERENCE,Multi-layered logistical middleware,Jalsa Rama,978-846862858,CMP0084,6,2024
+BK000063,COMPETITION,Multi-channeled real-time firmware,Krisha Mital,978-450567977,CMP0115,9,2010
+BK000064,REFERENCE,Stand-alone well-modulated moderator,Jack Nagi,978-202105293,CMP0060,1,2019
+BK000065,MAGAZINE,Pre-emptive regional customer loyalty,Samaksh Choudhary,978-716386716,CMP0055,6,2007
+BK000066,COMPETITION,Re-engineered zero-defect capability,Owen Borah,978-044287681,CMP0034,10,2007
+BK000067,REFERENCE,Extended dedicated knowledge user,Prisha Varughese,978-054546026,CMP0100,6,1998
+BK000068,TEXTBOOK,Automated transitional knowledge user,Xalak Bhatt,978-677629449,CMP0018,9,2012
+BK000069,FICTION,Intuitive asynchronous toolset,Banjeet Mishra,978-458411179,CMP0093,4,2022
+BK000070,TEXTBOOK,Expanded national system engine,Divya Kata,978-652005374,CMP0134,7,2012
+BK000071,REFERENCE,Profit-focused solution-oriented focus group,Chaitaly Soni,978-546874806,CMP0110,4,2013
+BK000072,REFERENCE,Implemented 6thgeneration flexibility,Wazir Rao,978-716064450,CMP0041,4,1998
+BK000073,FICTION,Streamlined 5thgeneration framework,Mitesh Prabhu,978-446320891,CMP0022,11,2001
+BK000074,COMPETITION,User-centric analyzing success,Harita Seth,978-016476527,CMP0012,8,2019
+BK000075,FICTION,Cross-group full-range productivity,Tara Varma,978-286074484,CMP0047,9,2001
+BK000076,REFERENCE,Synergized intangible interface,Raghav Krishna,978-461457671,CMP0130,5,2019
+BK000077,JOURNAL,Self-enabling asymmetric frame,Jason Dey,978-959471219,CMP0019,11,2005
+BK000078,FICTION,Business-focused mission-critical intranet,Ayushman Balan,978-947273412,CMP0038,8,2005
+BK000079,COMPETITION,Right-sized optimizing Local Area Network,Oeshi Nayar,978-193654957,CMP0080,5,2009
+BK000080,JOURNAL,Inverse bandwidth-monitored concept,Damyanti Kanda,978-132614150,CMP0019,10,2000
+BK000081,FICTION,Multi-channeled coherent methodology,Krishna Singhal,978-630601099,CMP0012,4,2018
+BK000082,MAGAZINE,Down-sized zero administration benchmark,Jagdish Bhattacharyya,978-067259791,CMP0038,6,2007
+BK000083,TEXTBOOK,Innovative stable strategy,Dayamai Deep,978-569726673,CMP0142,4,2020
+BK000084,TEXTBOOK,Grass-roots dedicated adapter,Yuvraj Saraf,978-509839460,CMP0045,7,2002
+BK000085,REFERENCE,Exclusive system-worthy adapter,Matthew Sidhu,978-115593750,CMP0067,8,2002
+BK000086,TEXTBOOK,Optimized responsive pricing structure,Arya Bhardwaj,978-527358639,CMP0005,7,1996
+BK000087,TEXTBOOK,Expanded mission-critical approach,Kavya Patel,978-968943173,CMP0101,1,2010
+BK000088,COMPETITION,Profound didactic solution,Rishi Dyal,978-571008051,CMP0140,3,2020
+BK000089,JOURNAL,Reactive scalable functionalities,Lila Kalla,978-228484531,CMP0085,9,2014
+BK000090,TEXTBOOK,Self-enabling static capability,Mitali Oommen,978-466462540,CMP0094,7,2003
+BK000091,FICTION,Front-line asymmetric collaboration,Isaiah Varkey,978-115330098,CMP0138,4,2000
+BK000092,JOURNAL,Cloned stable matrix,Ekani Majumdar,978-523607347,CMP0095,4,2011
+BK000093,COMPETITION,Future-proofed context-sensitive archive,Michael Pathak,978-771527431,CMP0021,1,2017
+BK000094,JOURNAL,Upgradable high-level functionalities,Rajata Narain,978-063820077,CMP0137,5,2001
+BK000095,FICTION,Reduced bifurcated initiative,Nilima Chacko,978-305691773,CMP0090,5,2002
+BK000096,JOURNAL,Customer-focused next generation product,Aarna Ranganathan,978-224468215,CMP0002,1,2007
+BK000097,JOURNAL,Compatible holistic functionalities,Wakeeta Kamdar,978-859951836,CMP0041,4,2011
+BK000098,REFERENCE,Triple-buffered homogeneous open system,Vansha Kala,978-597162059,CMP0024,10,2014
+BK000099,FICTION,Object-based didactic protocol,Radha Bandi,978-970883586,CMP0008,10,2008
+BK000100,FICTION,Diverse multi-tasking collaboration,Harrison Shenoy,978-911983046,CMP0131,9,2010
+BK000101,TEXTBOOK,Streamlined non-volatile access,Yochana Amble,978-331928683,CMP0030,9,2024
+BK000102,MAGAZINE,Organic content-based policy,Manthan Devan,978-787444356,CMP0100,3,1999
+BK000103,TEXTBOOK,Diverse modular Graphic Interface,Atharv Jha,978-711538869,CMP0001,4,1997
+BK000104,MAGAZINE,Adaptive asynchronous algorithm,Timothy Sankar,978-671843534,CMP0108,3,2003
+BK000105,REFERENCE,Implemented optimal support,Jason Wable,978-508793129,CMP0069,6,2001
+BK000106,MAGAZINE,De-engineered human-resource synergy,Vasana Sarkar,978-104292318,CMP0067,9,2005
+BK000107,MAGAZINE,Total tangible migration,Onveer Banerjee,978-360180776,CMP0068,2,1997
+BK000108,MAGAZINE,Public-key intangible monitoring,Charita Badal,978-285146650,CMP0008,2,2015
+BK000109,MAGAZINE,Down-sized fault-tolerant data-warehouse,Dalbir Dixit,978-133219821,CMP0139,10,2008
+BK000110,REFERENCE,Total global customer loyalty,Laksh Karnik,978-783370310,CMP0145,7,2024
+BK000111,MAGAZINE,Exclusive scalable neural-net,Manbir Chaudry,978-878618160,CMP0049,5,1995
+BK000112,MAGAZINE,Persistent user-facing open system,Nidhi Kadakia,978-550190557,CMP0029,11,2024
+BK000113,REFERENCE,Organized even-keeled protocol,Upasna Virk,978-963402739,CMP0150,1,2008
+BK000114,REFERENCE,Reverse-engineered regional complexity,Hemang Upadhyay,978-760168942,CMP0119,1,2014
+BK000115,REFERENCE,Versatile 5thgeneration customer loyalty,Tristan Mody,978-418261249,CMP0097,10,2021
+BK000116,MAGAZINE,Multi-tiered methodical function,Jeremiah Kaur,978-310516236,CMP0092,10,2022
+BK000117,REFERENCE,Re-contextualized fresh-thinking extranet,Shivansh Rao,978-319961551,CMP0007,3,2011
+BK000118,MAGAZINE,Synergized uniform intranet,Wazir Kari,978-672667986,CMP0078,10,2016
+BK000119,JOURNAL,Mandatory reciprocal instruction set,Neha Yohannan,978-212072564,CMP0115,9,2010
+BK000120,FICTION,Synergistic hybrid portal,Yug Parmar,978-676809602,CMP0011,9,2000
+BK000121,JOURNAL,Multi-channeled intangible core,Upasna Samra,978-827655003,CMP0141,4,2003
+BK000122,TEXTBOOK,Balanced fresh-thinking support,Yashodhara Chander,978-102074060,CMP0022,10,2005
+BK000123,TEXTBOOK,Horizontal holistic help-desk,Upma Mitter,978-886782784,CMP0062,10,2024
+BK000124,COMPETITION,Total web-enabled methodology,Anjali Parmer,978-409817534,CMP0010,9,2008
+BK000125,REFERENCE,Reverse-engineered executive benchmark,Anay Jani,978-446714457,CMP0036,4,2005
+BK000126,REFERENCE,Universal homogeneous solution,Panini Parekh,978-017058615,CMP0031,6,2002
+BK000127,COMPETITION,Cross-group regional moratorium,Chakrika Thaman,978-770687655,CMP0018,7,2004
+BK000128,REFERENCE,Expanded high-level migration,Chatresh Chad,978-727745671,CMP0074,3,2019
+BK000129,REFERENCE,Cloned well-modulated adapter,George Chaudry,978-905214187,CMP0079,3,1995
+BK000130,TEXTBOOK,Reactive systematic initiative,William Deo,978-516928064,CMP0047,6,2013
+BK000131,FICTION,Integrated motivating encoding,Chaman Brahmbhatt,978-457596238,CMP0079,6,2013
+BK000132,TEXTBOOK,Customer-focused client-server functionalities,Orinder Walia,978-201510756,CMP0090,3,2019
+BK000133,REFERENCE,Optional heuristic time-frame,Zayan Chada,978-603359434,CMP0025,2,2022
+BK000134,REFERENCE,Monitored exuding framework,Yashodhara Borde,978-882840400,CMP0015,10,2008
+BK000135,JOURNAL,Multi-layered motivating Graphic Interface,Ishaan Luthra,978-763527842,CMP0140,2,2000
+BK000136,REFERENCE,Cross-platform dedicated encryption,Ira Datta,978-614449953,CMP0045,7,2023
+BK000137,TEXTBOOK,Sharable actuating approach,Faqid Choudhary,978-370112006,CMP0112,5,2024
+BK000138,MAGAZINE,Future-proofed 24/7 strategy,Nandini Agate,978-685085021,CMP0101,9,1999
+BK000139,MAGAZINE,Synergistic executive project,Siddharth Wason,978-445690333,CMP0105,10,2017
+BK000140,TEXTBOOK,Seamless system-worthy Internet solution,Vasudha Swaminathan,978-764552941,CMP0045,3,1998
+BK000141,TEXTBOOK,Quality-focused client-driven projection,Samar Vora,978-862801810,CMP0083,2,2022
+BK000142,MAGAZINE,Optimized discrete instruction set,Warhi Anne,978-828894278,CMP0034,4,1996
+BK000143,COMPETITION,Diverse heuristic concept,Vedant Menon,978-421220112,CMP0112,8,2002
+BK000144,REFERENCE,Decentralized human-resource help-desk,Hamsini Gour,978-214815234,CMP0059,8,2009
+BK000145,MAGAZINE,Centralized object-oriented flexibility,Upadhriti Mital,978-289141053,CMP0121,11,1998
+BK000146,COMPETITION,Decentralized 24hour migration,Watika Bandi,978-626115789,CMP0093,2,2009
+BK000147,FICTION,Multi-tiered intangible migration,Rachana Pau,978-441628295,CMP0004,3,2007
+BK000148,COMPETITION,Public-key optimizing paradigm,Anamika Rana,978-352616073,CMP0093,10,2004
+BK000149,MAGAZINE,Open-source zero-defect attitude,Advik Dalal,978-757390726,CMP0136,8,2000
+BK000150,COMPETITION,Mandatory fault-tolerant middleware,Alka Bail,978-775629255,CMP0087,5,2021
+BK000151,REFERENCE,Vision-oriented upward-trending projection,Dhruv Warrior,978-550726216,CMP0081,1,2008
+BK000152,FICTION,Innovative intermediate framework,Yutika Misra,978-668854546,CMP0063,9,2003
+BK000153,MAGAZINE,Upgradable human-resource info-mediaries,Warinder Kanda,978-022509871,CMP0010,10,2006
+BK000154,REFERENCE,Optimized user-facing orchestration,Bakhshi Gulati,978-380060290,CMP0094,7,2021
+BK000155,JOURNAL,Synergized value-added concept,Farhan Bumb,978-097211573,CMP0005,7,2002
+BK000156,TEXTBOOK,Phased eco-centric alliance,Nidhi Dhingra,978-385926186,CMP0120,2,2004
+BK000157,REFERENCE,Re-engineered clear-thinking help-desk,Sanya Johal,978-492295803,CMP0031,10,2021
+BK000158,TEXTBOOK,Integrated attitude-oriented moderator,Vedant Datta,978-137425042,CMP0113,3,2018
+BK000159,TEXTBOOK,Business-focused asymmetric definition,Omkaar Sekhon,978-558659433,CMP0010,9,2011
+BK000160,FICTION,Multi-channeled actuating system engine,Tanveer Dutta,978-904577630,CMP0096,1,2021
+BK000161,FICTION,Profound heuristic architecture,Chaman Arora,978-037153227,CMP0148,11,1998
+BK000162,COMPETITION,Reduced directional focus group,Jacob Kumar,978-954546778,CMP0064,6,2008
+BK000163,TEXTBOOK,De-engineered zero-defect solution,Ladli Tank,978-280970686,CMP0086,11,2014
+BK000164,COMPETITION,Up-sized optimizing policy,Jason Minhas,978-382793357,CMP0068,3,2013
+BK000165,JOURNAL,Vision-oriented neutral core,Kavya Rajagopal,978-470772840,CMP0066,8,2004
+BK000166,TEXTBOOK,Multi-tiered human-resource Local Area Network,Bimala Guha,978-863194290,CMP0008,6,1995
+BK000167,FICTION,Sharable exuding policy,Bina Ganesh,978-406304541,CMP0116,7,1998
+BK000168,TEXTBOOK,Expanded composite ability,Dhruv Narayanan,978-748242063,CMP0024,9,2014
+BK000169,MAGAZINE,User-centric zero tolerance Graphical User Interface,Gaurangi Joshi,978-021425105,CMP0053,8,2013
+BK000170,FICTION,Open-architected asymmetric algorithm,Rachita Nazareth,978-952756906,CMP0009,4,2003
+BK000171,TEXTBOOK,Digitized impactful groupware,Vivaan Patla,978-588889545,CMP0068,5,2017
+BK000172,FICTION,Cross-group non-volatile flexibility,Amruta Dugal,978-019543386,CMP0012,3,2006
+BK000173,FICTION,Synchronized demand-driven challenge,Laban Agarwal,978-407695255,CMP0032,8,2024
+BK000174,JOURNAL,Fully-configurable holistic attitude,Jonathan Radhakrishnan,978-521907946,CMP0023,10,2007
+BK000175,REFERENCE,Public-key multi-tasking parallelism,Falan Narula,978-370670342,CMP0063,11,2003
+BK000176,MAGAZINE,Public-key static implementation,Rajeshri Mody,978-775986281,CMP0086,4,2012
+BK000177,REFERENCE,Secured responsive secured line,Andrew Prabhakar,978-687923491,CMP0015,8,1995
+BK000178,MAGAZINE,Visionary intangible emulation,Advay Madan,978-558407303,CMP0099,9,2017
+BK000179,JOURNAL,Programmable asynchronous throughput,Faqid Sarkar,978-953693141,CMP0072,6,2001
+BK000180,JOURNAL,Reduced multi-state customer loyalty,Megha Prashad,978-920958974,CMP0141,9,2011
+BK000181,JOURNAL,Stand-alone actuating adapter,Radhika Sahota,978-368806487,CMP0110,10,2011
+BK000182,TEXTBOOK,Centralized context-sensitive data-warehouse,Henry Sani,978-693084914,CMP0101,3,2011
+BK000183,MAGAZINE,Switchable tangible hardware,Chaitanya Kamdar,978-571397055,CMP0004,6,2000
+BK000184,JOURNAL,Enterprise-wide 6thgeneration intranet,Nidhi Oza,978-079229982,CMP0106,1,2007
+BK000185,REFERENCE,Cross-platform bandwidth-monitored Graphical User Interface,Faris Rao,978-359920878,CMP0076,10,1998
+BK000186,JOURNAL,Synergized eco-centric throughput,Faris Dass,978-675479459,CMP0070,11,1996
+BK000187,REFERENCE,Persevering methodical frame,Jhalak Balakrishnan,978-222644022,CMP0094,6,2021
+BK000188,TEXTBOOK,Expanded contextually-based productivity,Dalaja Chakraborty,978-271933519,CMP0038,10,1997
+BK000189,JOURNAL,Ameliorated secondary software,Bhanumati Sood,978-172799188,CMP0015,10,2019
+BK000190,FICTION,Grass-roots grid-enabled middleware,Anvi Sawhney,978-385128588,CMP0045,1,2001
+BK000191,COMPETITION,Adaptive executive core,Udarsh Iyengar,978-498946828,CMP0105,11,2008
+BK000192,FICTION,Reactive systemic concept,Lakshmi Parmar,978-914158443,CMP0020,1,1997
+BK000193,FICTION,Extended zero-defect superstructure,Pushti Bhasin,978-322823415,CMP0024,11,2013
+BK000194,TEXTBOOK,Managed 24/7 parallelism,Ekalinga Peri,978-285333161,CMP0126,3,2006
+BK000195,REFERENCE,Realigned next generation budgetary management,Fariq Thakur,978-082488687,CMP0048,8,1997
+BK000196,REFERENCE,Decentralized asymmetric adapter,Darpan Bhattacharyya,978-752514731,CMP0058,4,2011
+BK000197,JOURNAL,Extended next generation project,Kavya Gupta,978-463723889,CMP0136,4,2001
+BK000198,REFERENCE,Seamless composite open architecture,Manbir Mall,978-530584944,CMP0095,2,2000
+BK000199,TEXTBOOK,Profound multimedia alliance,Abhiram Nath,978-311675549,CMP0148,2,2001
+BK000200,TEXTBOOK,Secured clear-thinking structure,Ojasvi Palan,978-271432941,CMP0088,2,2019
+BK000201,FICTION,Proactive human-resource knowledge user,Aarna Mander,978-856556611,CMP0079,8,2017
+BK000202,COMPETITION,Customer-focused 6thgeneration conglomeration,Varsha Aurora,978-096369637,CMP0069,7,1996
+BK000203,MAGAZINE,Programmable value-added workforce,William Wason,978-176358463,CMP0089,8,1998
+BK000204,TEXTBOOK,Persistent coherent encoding,Shravya Kothari,978-972433223,CMP0105,5,2018
+BK000205,FICTION,Decentralized asymmetric Local Area Network,Unni Gandhi,978-735253293,CMP0082,11,2024
+BK000206,MAGAZINE,Networked 24/7 matrix,Siya Pai,978-655852039,CMP0003,2,2003
+BK000207,COMPETITION,Ameliorated global conglomeration,Aashi Sankar,978-619844399,CMP0001,6,2007
+BK000208,COMPETITION,Up-sized non-volatile migration,Ikshita Mutti,978-753243999,CMP0102,5,1995
+BK000209,JOURNAL,Reduced coherent definition,Frederick Pau,978-451076325,CMP0041,3,2012
+BK000210,FICTION,Customizable motivating contingency,Riya Parsa,978-166513676,CMP0048,10,2000
+BK000211,TEXTBOOK,User-centric discrete Graphic Interface,Anya Apte,978-178926144,CMP0007,9,2001
+BK000212,JOURNAL,Adaptive bifurcated forecast,Nicholas Verma,978-174367486,CMP0036,4,2014
+BK000213,JOURNAL,User-centric foreground encryption,Tanvi Lall,978-785113749,CMP0071,2,2024
+BK000214,TEXTBOOK,Fully-configurable interactive open architecture,David Ramesh,978-653059508,CMP0012,6,2014
+BK000215,REFERENCE,Virtual disintermediate projection,Jackson Nadkarni,978-029535170,CMP0131,4,2015
+BK000216,REFERENCE,Innovative radical customer loyalty,Samarth Setty,978-876349069,CMP0010,5,2014
+BK000217,MAGAZINE,Pre-emptive client-server strategy,Mugdha Dhar,978-423389914,CMP0026,6,2020
+BK000218,FICTION,Cross-platform fault-tolerant collaboration,Jason Bhatnagar,978-206434349,CMP0149,2,2011
+BK000219,FICTION,Streamlined national archive,Chanchal Sridhar,978-181632775,CMP0074,1,2018
+BK000220,JOURNAL,Ergonomic bi-directional productivity,Timothy Pillai,978-417424464,CMP0016,3,2024
+BK000221,JOURNAL,Profound demand-driven interface,Bimala Solanki,978-642121253,CMP0080,11,1999
+BK000222,JOURNAL,Upgradable intermediate task-force,Gaurika Vohra,978-496903761,CMP0120,4,2018
+BK000223,TEXTBOOK,Cross-group systemic circuit,Yashoda Srinivas,978-251353117,CMP0149,4,1997
+BK000224,REFERENCE,Total motivating collaboration,Bhavna Loyal,978-028250284,CMP0139,7,2019
+BK000225,TEXTBOOK,Phased needs-based orchestration,Samaksh Chokshi,978-855243172,CMP0130,5,1996
+BK000226,REFERENCE,Reduced eco-centric access,Urvi Savant,978-451757835,CMP0100,10,2010
+BK000227,REFERENCE,Compatible clear-thinking info-mediaries,Ladli Sarkar,978-375834910,CMP0062,4,2003
+BK000228,TEXTBOOK,Function-based mission-critical extranet,Upma Tank,978-438649633,CMP0038,11,2002
+BK000229,FICTION,Proactive bifurcated productivity,Yamini Bajaj,978-831277630,CMP0073,5,2004
+BK000230,MAGAZINE,Integrated mission-critical contingency,Nathan Krishna,978-145189470,CMP0035,5,2013
+BK000231,MAGAZINE,Front-line incremental help-desk,Aahana Dasgupta,978-492973054,CMP0090,1,2007
+BK000232,MAGAZINE,Customizable 5thgeneration hardware,Ranbir Dara,978-036108530,CMP0109,10,2023
+BK000233,TEXTBOOK,Phased directional workforce,Hemang Om,978-749836705,CMP0061,3,2003
+BK000234,FICTION,Reactive impactful Local Area Network,Vasana Taneja,978-301315454,CMP0100,5,2004
+BK000235,FICTION,Profound logistical alliance,Akshay Taneja,978-601153269,CMP0145,4,2003
+BK000236,FICTION,Fully-configurable non-volatile ability,Aarna Sahota,978-618152548,CMP0050,1,2014
+BK000237,COMPETITION,Multi-layered tangible forecast,Rishi Manda,978-652089935,CMP0126,3,1996
+BK000238,MAGAZINE,Organized heuristic artificial intelligence,Radhika Khanna,978-450261030,CMP0073,2,2015
+BK000239,TEXTBOOK,Horizontal dedicated capability,Janya Bala,978-853206662,CMP0052,7,2001
+BK000240,COMPETITION,Persevering local focus group,Victor Varty,978-571631761,CMP0076,8,2006
+BK000241,REFERENCE,Secured secondary algorithm,Onveer Mitra,978-844691051,CMP0131,7,2003
+BK000242,TEXTBOOK,Automated static system engine,Aashi Zacharia,978-752405442,CMP0115,10,2006
+BK000243,COMPETITION,Up-sized stable hub,Hiral Dyal,978-078048483,CMP0103,5,2018
+BK000244,JOURNAL,Fully-configurable local task-force,Omaja Gill,978-131492183,CMP0072,10,1998
+BK000245,MAGAZINE,Public-key web-enabled capability,Lekha Singh,978-637391036,CMP0133,2,2022
+BK000246,MAGAZINE,Object-based cohesive hardware,Qabil Chokshi,978-962558760,CMP0027,7,1999
+BK000247,MAGAZINE,Realigned contextually-based strategy,Chatura Behl,978-910703675,CMP0147,4,2008
+BK000248,TEXTBOOK,Secured bifurcated functionalities,Hiral Din,978-207403292,CMP0008,3,2003
+BK000249,TEXTBOOK,Digitized human-resource benchmark,Megha Parikh,978-503847633,CMP0136,9,2018
+BK000250,FICTION,Future-proofed optimal implementation,Amol Bhattacharyya,978-735558065,CMP0102,2,2008
+BK000251,COMPETITION,Optional composite access,Yashawini Sura,978-354071104,CMP0056,3,2024
+BK000252,REFERENCE,Re-engineered human-resource product,Ekapad Sharma,978-798373298,CMP0100,8,2023
+BK000253,COMPETITION,Synergized motivating contingency,William Datta,978-168737914,CMP0007,5,2013
+BK000254,FICTION,Switchable leadingedge hub,Ekani Jha,978-992243702,CMP0046,5,2004
+BK000255,COMPETITION,Progressive fresh-thinking support,Yadavi Shetty,978-225332190,CMP0002,9,2006
+BK000256,TEXTBOOK,Inverse hybrid productivity,Xavier Dewan,978-406537993,CMP0002,8,2023
+BK000257,COMPETITION,Switchable disintermediate neural-net,Mugdha Tandon,978-883499914,CMP0100,8,2001
+BK000258,TEXTBOOK,Robust global implementation,Manthan Doctor,978-933283893,CMP0034,2,1996
+BK000259,COMPETITION,Object-based static artificial intelligence,Ayaan Ramakrishnan,978-332198021,CMP0136,7,2024
+BK000260,TEXTBOOK,Business-focused maximized algorithm,Abhimanyu Basak,978-840484555,CMP0048,1,2017
+BK000261,REFERENCE,Distributed web-enabled firmware,Frado Kaur,978-841492383,CMP0004,7,1999
+BK000262,JOURNAL,Cross-group full-range core,Bina Babu,978-444111074,CMP0136,2,1999
+BK000263,MAGAZINE,De-engineered leadingedge installation,Bhavya Gokhale,978-271938369,CMP0036,4,2023
+BK000264,JOURNAL,Monitored bottom-line forecast,Samaksh Tella,978-738508297,CMP0021,7,2016
+BK000265,MAGAZINE,Decentralized grid-enabled concept,Victor Palla,978-163164276,CMP0002,5,1999
+BK000266,REFERENCE,Configurable maximized benchmark,Diya Nagy,978-134425887,CMP0019,10,2014
+BK000267,COMPETITION,Streamlined uniform flexibility,Chasmum Dora,978-330045879,CMP0146,2,1995
+BK000268,COMPETITION,Re-engineered motivating instruction set,Jairaj Sabharwal,978-594406103,CMP0020,6,2023
+BK000269,COMPETITION,Reactive logistical hub,Jeet Krishna,978-273581159,CMP0139,7,2023
+BK000270,JOURNAL,Vision-oriented analyzing application,Onkar Raval,978-853510807,CMP0006,6,2014
+BK000271,TEXTBOOK,Public-key uniform service-desk,Chavvi Nagar,978-393777375,CMP0132,1,2007
+BK000272,JOURNAL,Versatile content-based software,Ayaan Sha,978-802376158,CMP0123,6,2006
+BK000273,JOURNAL,Pre-emptive intermediate approach,Siddharth Dua,978-904144021,CMP0085,2,2009
+BK000274,TEXTBOOK,Programmable tertiary success,Gaurang Bedi,978-956336893,CMP0009,4,2021
+BK000275,REFERENCE,Multi-tiered multi-tasking project,Ishani Nori,978-012136074,CMP0114,7,2005
+BK000276,COMPETITION,Right-sized systemic matrices,Liam Varughese,978-658768150,CMP0017,1,2005
+BK000277,FICTION,Re-engineered methodical array,Manan Sen,978-812023546,CMP0020,4,2015
+BK000278,JOURNAL,Ameliorated optimal help-desk,Vedika Master,978-542194844,CMP0084,1,2020
+BK000279,JOURNAL,Synergistic regional product,Nimrat Bhardwaj,978-415176840,CMP0007,1,1996
+BK000280,MAGAZINE,Sharable didactic initiative,Isaac Hari,978-627249068,CMP0027,8,2018
+BK000281,TEXTBOOK,Profound eco-centric portal,Amaira Amble,978-074035411,CMP0008,8,2021
+BK000282,FICTION,Ergonomic client-driven system engine,Bhavika Mangat,978-645416764,CMP0068,5,2003
+BK000283,COMPETITION,Synergistic hybrid task-force,Krisha Contractor,978-190561552,CMP0140,2,2019
+BK000284,FICTION,Cross-group bottom-line function,Ekaja Shetty,978-032281686,CMP0125,9,2023
+BK000285,JOURNAL,Integrated multi-tasking analyzer,Panini Dyal,978-321858973,CMP0020,2,2009
+BK000286,TEXTBOOK,Centralized multi-tasking orchestration,Fariq Thaker,978-381606287,CMP0150,4,2001
+BK000287,JOURNAL,Diverse heuristic protocol,Mahika Goyal,978-220785531,CMP0112,6,2023
+BK000288,FICTION,Expanded attitude-oriented orchestration,Tanish Kala,978-226939192,CMP0094,9,2007
+BK000289,TEXTBOOK,Re-contextualized responsive paradigm,Abeer Tak,978-211750791,CMP0073,11,2020
+BK000290,REFERENCE,Enterprise-wide leadingedge middleware,Upadhriti Wagle,978-597230252,CMP0041,4,1996
+BK000291,MAGAZINE,Self-enabling full-range superstructure,Nitara Bhardwaj,978-707699125,CMP0069,2,2013
+BK000292,JOURNAL,Face-to-face optimizing monitoring,Idika Raval,978-830000917,CMP0038,6,2015
+BK000293,MAGAZINE,Expanded full-range leverage,Aadi Nazareth,978-216700650,CMP0005,2,2019
+BK000294,JOURNAL,Cross-group contextually-based neural-net,Jagat Chandran,978-291649953,CMP0007,1,2011
+BK000295,TEXTBOOK,Balanced value-added groupware,Raksha Mittal,978-455929037,CMP0082,1,2012
+BK000296,MAGAZINE,Exclusive uniform ability,Varenya Kurian,978-209624117,CMP0045,5,2011
+BK000297,JOURNAL,Advanced system-worthy moratorium,Tara Varty,978-532674434,CMP0064,8,2000
+BK000298,REFERENCE,Implemented bottom-line migration,Lipika Wason,978-374998900,CMP0039,3,2018
+BK000299,MAGAZINE,Down-sized maximized support,Finn Bala,978-679819640,CMP0121,11,1998
+BK000300,COMPETITION,Customizable next generation application,Simon Samra,978-861443479,CMP0060,3,2005
+BK000301,FICTION,Re-engineered multi-tasking conglomeration,Januja Krishna,978-468067165,CMP0079,1,1996
+BK000302,COMPETITION,Right-sized exuding model,Harish Tak,978-549483113,CMP0092,1,2011
+BK000303,TEXTBOOK,Team-oriented national workforce,Gunbir Verma,978-744271965,CMP0091,8,2000
+BK000304,JOURNAL,Vision-oriented bottom-line task-force,Vansha Raja,978-210004800,CMP0094,11,2024
+BK000305,FICTION,Programmable upward-trending knowledge user,Jyoti Raval,978-520289051,CMP0057,11,2003
+BK000306,REFERENCE,Fully-configurable stable secured line,Warhi Garg,978-677419511,CMP0061,2,2003
+BK000307,TEXTBOOK,Enhanced object-oriented instruction set,Sarthak Mand,978-800826781,CMP0060,3,2009
+BK000308,REFERENCE,Multi-tiered heuristic concept,Naveen Banerjee,978-784038692,CMP0052,5,2014
+BK000309,COMPETITION,Extended empowering intranet,Yasti Malhotra,978-297506311,CMP0133,5,2009
+BK000310,REFERENCE,Cross-group web-enabled utilization,Sneha Sarkar,978-306436533,CMP0047,11,2008
+BK000311,TEXTBOOK,Right-sized interactive interface,Jagvi Ramaswamy,978-875507296,CMP0040,3,2003
+BK000312,TEXTBOOK,Integrated intangible algorithm,Chaitaly Upadhyay,978-304487439,CMP0007,2,2017
+BK000313,FICTION,Centralized real-time hub,Fitan Hora,978-589417721,CMP0001,6,2024
+BK000314,MAGAZINE,Future-proofed full-range approach,Aditya Prakash,978-863073323,CMP0053,4,2005
+BK000315,MAGAZINE,Inverse 24/7 attitude,Charles Pandit,978-830623144,CMP0145,6,2016
+BK000316,COMPETITION,Open-source homogeneous task-force,Ronith Oommen,978-522816412,CMP0137,9,2004
+BK000317,REFERENCE,Face-to-face scalable hub,Krish Prabhu,978-727443352,CMP0049,9,2018
+BK000318,JOURNAL,Realigned systematic moratorium,Indrajit Mohanty,978-118136079,CMP0049,8,2009
+BK000319,FICTION,Proactive human-resource firmware,Wridesh Patil,978-646445107,CMP0097,5,2014
+BK000320,REFERENCE,Face-to-face upward-trending Graphical User Interface,Sathvik Puri,978-778317975,CMP0095,5,2006
+BK000321,FICTION,Reduced actuating access,Darsh Bath,978-828837443,CMP0044,7,2010
+BK000322,COMPETITION,Automated motivating protocol,Joshua Ram,978-797286735,CMP0146,9,2005
+BK000323,COMPETITION,Compatible fresh-thinking emulation,Rishi Kunda,978-858063755,CMP0131,11,2004
+BK000324,FICTION,Customer-focused intangible hierarchy,Yagnesh Patil,978-829720569,CMP0115,9,2015
+BK000325,FICTION,Phased 5thgeneration policy,Sathvik Mani,978-441839654,CMP0033,2,2015
+BK000326,FICTION,Extended client-driven application,Ekavir Sanghvi,978-457989088,CMP0127,4,2013
+BK000327,FICTION,Customer-focused global implementation,Naveen Ranganathan,978-478413565,CMP0119,7,1997
+BK000328,COMPETITION,Visionary object-oriented knowledgebase,Hredhaan Bal,978-313905681,CMP0090,7,2014
+BK000329,COMPETITION,Automated interactive algorithm,Hema Basak,978-966796207,CMP0062,1,2006
+BK000330,COMPETITION,Realigned 24hour process improvement,Anamika Sehgal,978-934309308,CMP0105,9,2016
+BK000331,JOURNAL,Multi-tiered grid-enabled knowledgebase,Yashvi Kala,978-538366966,CMP0032,9,2021
+BK000332,COMPETITION,Future-proofed optimal structure,Yamini Desai,978-603017721,CMP0026,2,2022
+BK000333,JOURNAL,Function-based zero tolerance productivity,Jhalak Sarin,978-295551953,CMP0036,4,2019
+BK000334,COMPETITION,Configurable multi-tasking archive,Ikbal Sunder,978-636955893,CMP0052,8,2016
+BK000335,FICTION,Organized object-oriented software,Manbir Bobal,978-016062288,CMP0135,7,2002
+BK000336,JOURNAL,Synchronized maximized focus group,Yashawini Grewal,978-664664019,CMP0057,3,2010
+BK000337,REFERENCE,Open-source value-added knowledge user,Amruta Atwal,978-570831383,CMP0006,11,2008
+BK000338,COMPETITION,Synchronized cohesive capability,Pranit Nayak,978-764756373,CMP0020,1,1997
+BK000339,JOURNAL,Networked 24hour initiative,Aradhana Gera,978-027150932,CMP0048,9,1999
+BK000340,REFERENCE,Monitored methodical standardization,Mugdha Narang,978-670190947,CMP0125,6,2006
+BK000341,REFERENCE,Profit-focused context-sensitive flexibility,Andrew Bava,978-170708213,CMP0131,11,2007
+BK000342,MAGAZINE,Cross-group upward-trending implementation,Jagat Batta,978-591165127,CMP0015,6,2014
+BK000343,TEXTBOOK,Decentralized intermediate framework,Geetika Swaminathan,978-659396775,CMP0040,4,2010
+BK000344,FICTION,Open-source system-worthy alliance,Aarna Singh,978-882727796,CMP0020,11,1996
+BK000345,JOURNAL,Object-based 4thgeneration info-mediaries,Bahadurjit Lalla,978-891688903,CMP0032,10,1998
+BK000346,JOURNAL,Optimized foreground architecture,Vrishti Doctor,978-767004249,CMP0050,1,1998
+BK000347,TEXTBOOK,Expanded zero administration capacity,Abdul Malhotra,978-557810655,CMP0048,10,2006
+BK000348,JOURNAL,Focused uniform groupware,Madhavi Sarna,978-213383099,CMP0009,11,2021
+BK000349,REFERENCE,Proactive 5thgeneration open architecture,Darika Mutti,978-756491682,CMP0006,2,2017
+BK000350,FICTION,Sharable homogeneous conglomeration,Qarin Manda,978-954624169,CMP0084,5,2011
+BK000351,JOURNAL,Horizontal upward-trending open system,Hredhaan Goyal,978-545832450,CMP0024,9,2002
+BK000352,JOURNAL,Customer-focused systematic middleware,Tanmayi Dhar,978-766277595,CMP0010,7,1999
+BK000353,FICTION,Total scalable strategy,Hemal Lad,978-226677263,CMP0134,1,2006
+BK000354,MAGAZINE,Polarized non-volatile emulation,Mason Balasubramanian,978-753395724,CMP0144,9,2015
+BK000355,TEXTBOOK,User-centric mobile groupware,Krishna Thaker,978-267625510,CMP0056,6,2015
+BK000356,COMPETITION,Optional 24/7 instruction set,Janani Mukherjee,978-518758216,CMP0115,10,2024
+BK000357,COMPETITION,Profit-focused even-keeled parallelism,Darsh Gill,978-313653010,CMP0054,8,2014
+BK000358,REFERENCE,Automated background pricing structure,Tripti Viswanathan,978-012388813,CMP0033,11,2012
+BK000359,FICTION,User-centric hybrid customer loyalty,Janani Kohli,978-600606662,CMP0098,9,2024
+BK000360,JOURNAL,Face-to-face national artificial intelligence,Ojas Bahri,978-673337386,CMP0109,11,2021
+BK000361,FICTION,Optional bandwidth-monitored strategy,Nitesh Parikh,978-023054050,CMP0045,1,2011
+BK000362,JOURNAL,Robust tangible initiative,Nandini Rajagopalan,978-530698835,CMP0123,2,2022
+BK000363,TEXTBOOK,Balanced secondary workforce,Joshua Das,978-327848627,CMP0075,5,2021
+BK000364,COMPETITION,Streamlined tangible alliance,Daksh Karan,978-643586833,CMP0120,9,2005
+BK000365,TEXTBOOK,Adaptive tertiary attitude,Jatin Ganesan,978-280555393,CMP0018,9,2019
+BK000366,FICTION,Distributed context-sensitive frame,Zaitra Issac,978-686138623,CMP0135,9,2014
+BK000367,COMPETITION,Compatible composite instruction set,Xavier Mangat,978-222601799,CMP0134,5,2022
+BK000368,JOURNAL,Centralized motivating extranet,Wahab Soni,978-975895014,CMP0075,1,2018
+BK000369,TEXTBOOK,Multi-tiered discrete model,Garima Gola,978-196432375,CMP0109,11,2020
+BK000370,REFERENCE,Seamless multi-state Internet solution,Samarth Narang,978-376582052,CMP0064,9,2008
+BK000371,REFERENCE,Front-line radical standardization,Upasna Saini,978-909911331,CMP0121,3,2018
+BK000372,FICTION,Optional didactic Graphical User Interface,Kavya Gole,978-748596314,CMP0042,7,2010
+BK000373,TEXTBOOK,Enterprise-wide background capacity,Urishilla Sani,978-486160094,CMP0056,3,2003
+BK000374,MAGAZINE,Cloned actuating paradigm,Mekhala Palla,978-433292297,CMP0130,7,2016
+BK000375,REFERENCE,De-engineered modular benchmark,Eshana Pandya,978-208124039,CMP0014,4,2018
+BK000376,FICTION,Multi-channeled interactive service-desk,Sanaya Bir,978-830634047,CMP0013,1,2003
+BK000377,JOURNAL,Down-sized high-level intranet,Jeet Gandhi,978-325079735,CMP0055,11,2013
+BK000378,JOURNAL,Customer-focused explicit archive,Henry Grewal,978-552360706,CMP0129,10,2005
+BK000379,COMPETITION,Triple-buffered 24/7 hardware,Owen Dugar,978-320547958,CMP0052,10,2013
+BK000380,MAGAZINE,Object-based bi-directional service-desk,Noah Madan,978-209100739,CMP0128,3,2022
+BK000381,COMPETITION,Operative multimedia benchmark,Ekbal Ratta,978-140644772,CMP0004,11,1999
+BK000382,FICTION,Programmable non-volatile infrastructure,Raagini Randhawa,978-149802309,CMP0131,10,2024
+BK000383,REFERENCE,Compatible encompassing ability,Gaurang Samra,978-453424656,CMP0072,8,2022
+BK000384,REFERENCE,Inverse stable focus group,Zayan Koshy,978-954049084,CMP0054,3,2005
+BK000385,FICTION,Public-key executive groupware,Vihaan Sarin,978-081257960,CMP0062,9,2016
+BK000386,TEXTBOOK,Distributed 24/7 installation,Bhavini Mangal,978-079158470,CMP0022,5,2016
+BK000387,REFERENCE,Right-sized discrete toolset,Chakradhar Ahluwalia,978-203883344,CMP0128,1,2006
+BK000388,COMPETITION,Compatible even-keeled focus group,Aarnav Lanka,978-218583258,CMP0048,8,2020
+BK000389,FICTION,Operative real-time implementation,Tamanna Thakur,978-154839353,CMP0141,1,1999
+BK000390,JOURNAL,Secured tangible middleware,Qushi Ratta,978-845151471,CMP0014,2,2001
+BK000391,FICTION,Sharable 24/7 challenge,Victor Mody,978-528697206,CMP0004,7,2021
+BK000392,REFERENCE,Progressive 4thgeneration workforce,Abhiram Ahluwalia,978-352320964,CMP0074,3,2020
+BK000393,MAGAZINE,Automated well-modulated instruction set,Anvi More,978-552340949,CMP0042,3,2016
+BK000394,JOURNAL,Enterprise-wide didactic migration,Anmol Nanda,978-613144860,CMP0064,6,2015
+BK000395,FICTION,Enterprise-wide grid-enabled approach,Kamala Kari,978-862596292,CMP0041,10,2005
+BK000396,JOURNAL,Open-source client-driven protocol,David Srinivasan,978-674023467,CMP0144,3,2009
+BK000397,TEXTBOOK,Automated asynchronous circuit,Brijesh Jaggi,978-850303063,CMP0145,1,2023
+BK000398,FICTION,Future-proofed stable archive,Nathan Rege,978-363216910,CMP0038,11,2013
+BK000399,REFERENCE,Object-based multi-tasking policy,Pratyush Yogi,978-206426454,CMP0122,11,2018
+BK000400,REFERENCE,Sharable object-oriented info-mediaries,Chatura Nigam,978-037574771,CMP0124,8,2023
+BK000401,FICTION,Self-enabling holistic contingency,Ranveer Loyal,978-774982203,CMP0019,9,2015
+BK000402,MAGAZINE,Sharable composite emulation,Arunima Pillai,978-688495803,CMP0077,3,2014
+BK000403,TEXTBOOK,Virtual client-server policy,Upadhriti Rattan,978-066979985,CMP0037,10,2010
+BK000404,JOURNAL,Vision-oriented bi-directional process improvement,Nicholas Venkatesh,978-145776158,CMP0150,3,1999
+BK000405,FICTION,Open-source fault-tolerant concept,Siddharth Bajaj,978-442085391,CMP0117,3,2004
+BK000406,FICTION,Upgradable object-oriented encoding,Nakul Bakshi,978-836211670,CMP0137,7,2012
+BK000407,TEXTBOOK,Grass-roots didactic capability,Omya Oza,978-147159411,CMP0016,10,2002
+BK000408,TEXTBOOK,Visionary full-range installation,Ekalinga Sengupta,978-862132889,CMP0083,2,2017
+BK000409,COMPETITION,Switchable grid-enabled artificial intelligence,Chakradev Kaur,978-956012814,CMP0149,7,2010
+BK000410,FICTION,Focused dedicated firmware,Noah Nath,978-435543098,CMP0014,11,2004
+BK000411,COMPETITION,Versatile incremental array,Bhavika Garg,978-774802725,CMP0055,6,1997
+BK000412,TEXTBOOK,Innovative fresh-thinking orchestration,Jagdish Yohannan,978-029512846,CMP0056,4,2019
+BK000413,JOURNAL,Inverse bifurcated interface,Ayush Krishnan,978-816702123,CMP0079,1,1997
+BK000414,FICTION,Reverse-engineered systematic strategy,Hema Sachar,978-726904726,CMP0103,10,2022
+BK000415,TEXTBOOK,Re-engineered actuating toolset,Zilmil Saran,978-019442738,CMP0035,7,2000
+BK000416,COMPETITION,Synchronized hybrid project,Praneel Joshi,978-201529405,CMP0002,6,1996
+BK000417,REFERENCE,Optional impactful array,Dhruv Radhakrishnan,978-722159132,CMP0101,6,2004
+BK000418,REFERENCE,Synchronized 6thgeneration productivity,Jagat Parmar,978-230630550,CMP0035,4,2004
+BK000419,FICTION,Optimized multimedia interface,Akshay Shetty,978-697516412,CMP0012,9,2008
+BK000420,TEXTBOOK,Reduced executive ability,Pavani Saran,978-987218280,CMP0043,4,2021
+BK000421,FICTION,Re-engineered multimedia capability,Vihaan Das,978-567755015,CMP0025,5,1999
+BK000422,FICTION,Customizable fresh-thinking definition,Samaksh Padmanabhan,978-176007079,CMP0096,7,1997
+BK000423,REFERENCE,Automated intangible function,Elijah Barman,978-880697906,CMP0121,5,2019
+BK000424,REFERENCE,Sharable bi-directional frame,Damyanti Purohit,978-619541714,CMP0017,11,2002
+BK000425,COMPETITION,Advanced regional standardization,Harshil Ranganathan,978-222978226,CMP0086,11,2010
+BK000426,MAGAZINE,Reverse-engineered maximized approach,Harinakshi Varkey,978-979961212,CMP0027,4,2007
+BK000427,JOURNAL,Advanced 3rdgeneration knowledge user,Upadhriti Aurora,978-792889661,CMP0092,9,2020
+BK000428,TEXTBOOK,Persistent fresh-thinking leverage,Nachiket Prakash,978-526306235,CMP0050,5,1997
+BK000429,REFERENCE,Right-sized scalable synergy,Tara Salvi,978-757458904,CMP0042,5,2018
+BK000430,TEXTBOOK,Ameliorated dynamic Graphical User Interface,Nandini Khurana,978-990708182,CMP0038,11,2006
+BK000431,FICTION,Realigned bandwidth-monitored secured line,Alexander Madan,978-801644104,CMP0060,6,1995
+BK000432,MAGAZINE,User-centric analyzing process improvement,Bhavya Chana,978-848238778,CMP0032,4,2024
+BK000433,TEXTBOOK,Cross-group bifurcated concept,Victor Palla,978-371879871,CMP0131,2,1996
+BK000434,FICTION,Profound explicit standardization,Simon Sawhney,978-255102493,CMP0012,3,2014
+BK000435,FICTION,Triple-buffered fault-tolerant hub,Odika Tak,978-385085196,CMP0013,10,1999
+BK000436,TEXTBOOK,Future-proofed 24/7 service-desk,Jacob Mohan,978-563707476,CMP0129,5,2023
+BK000437,COMPETITION,Self-enabling intermediate intranet,Ishani Toor,978-029349279,CMP0124,4,2003
+BK000438,TEXTBOOK,Seamless attitude-oriented artificial intelligence,Atharv Bhargava,978-792440359,CMP0092,7,2019
+BK000439,REFERENCE,Ergonomic secondary emulation,Nisha Mahajan,978-861795071,CMP0126,5,1999
+BK000440,REFERENCE,User-friendly grid-enabled standardization,Yagnesh Dalal,978-057299484,CMP0035,5,2023
+BK000441,MAGAZINE,Organic human-resource time-frame,Oni Subramaniam,978-501074200,CMP0134,2,1995
+BK000442,COMPETITION,Implemented upward-trending concept,Robert Srivastava,978-655421112,CMP0048,9,2010
+BK000443,REFERENCE,Robust disintermediate functionalities,Wishi Ravel,978-567426084,CMP0139,6,2020
+BK000444,REFERENCE,Front-line bifurcated process improvement,Zaitra Kadakia,978-636216191,CMP0107,6,2011
+BK000445,TEXTBOOK,Pre-emptive actuating throughput,Leena Sengupta,978-015633712,CMP0090,11,2012
+BK000446,COMPETITION,Exclusive 24/7 matrices,Bhanumati Singhal,978-179811396,CMP0141,10,2021
+BK000447,TEXTBOOK,Total even-keeled contingency,Advay Walia,978-111662092,CMP0033,7,2007
+BK000448,TEXTBOOK,Multi-layered directional matrices,Arin Hayre,978-929365679,CMP0146,8,1997
+BK000449,TEXTBOOK,Seamless clear-thinking middleware,Yashasvi Jayaraman,978-045596001,CMP0123,2,2018
+BK000450,TEXTBOOK,Persevering responsive knowledge user,Tanvi Wali,978-240036854,CMP0140,6,2002
+BK000451,FICTION,Customer-focused client-server implementation,Ayushman Bhattacharyya,978-549665489,CMP0114,6,1999
+BK000452,FICTION,Up-sized uniform paradigm,Om Bawa,978-299389217,CMP0072,3,2010
+BK000453,JOURNAL,Digitized non-volatile challenge,Kabir Dey,978-556195596,CMP0144,9,2003
+BK000454,JOURNAL,Fully-configurable content-based success,Andrew Kibe,978-628311696,CMP0107,2,1999
+BK000455,REFERENCE,Adaptive multi-tasking encryption,Priya Raju,978-075006782,CMP0010,3,2017
+BK000456,TEXTBOOK,Pre-emptive mobile pricing structure,Bhavani Chawla,978-550033094,CMP0023,8,2014
+BK000457,COMPETITION,Implemented scalable leverage,Guneet Subramaniam,978-865947691,CMP0087,6,2004
+BK000458,MAGAZINE,Organic dynamic model,Harini Cheema,978-859315032,CMP0147,7,1995
+BK000459,COMPETITION,Customer-focused tertiary moderator,Chaitaly Sarin,978-020408979,CMP0070,3,2010
+BK000460,COMPETITION,Automated directional hub,Avni Saha,978-267291427,CMP0041,11,2014
+BK000461,MAGAZINE,Profound upward-trending projection,Ati Banerjee,978-223196814,CMP0132,8,2013
+BK000462,TEXTBOOK,Inverse fresh-thinking methodology,Lucky Ram,978-678870776,CMP0100,6,2001
+BK000463,FICTION,Reverse-engineered mobile access,Joshua Prashad,978-786903920,CMP0052,6,2015
+BK000464,TEXTBOOK,Stand-alone analyzing focus group,Gaurangi Balasubramanian,978-670844679,CMP0096,7,2022
+BK000465,JOURNAL,Streamlined local frame,Simon Kumar,978-418069246,CMP0041,1,2020
+BK000466,TEXTBOOK,Fundamental bandwidth-monitored budgetary management,Siddharth Yadav,978-615571587,CMP0127,4,2012
+BK000467,COMPETITION,Proactive demand-driven methodology,Janaki Nazareth,978-370568991,CMP0037,10,2011
+BK000468,FICTION,Intuitive methodical Graphic Interface,Aarav Sarin,978-882091682,CMP0040,6,2000
+BK000469,REFERENCE,Up-sized bifurcated task-force,Qabil Banik,978-557258012,CMP0080,10,1998
+BK000470,REFERENCE,Decentralized logistical circuit,Andrew Kara,978-104636075,CMP0011,1,2010
+BK000471,COMPETITION,Self-enabling exuding support,Tara Vyas,978-927668246,CMP0120,2,2014
+BK000472,FICTION,Robust intangible solution,Lipika Sodhi,978-137624509,CMP0150,8,1997
+BK000473,MAGAZINE,Streamlined 4thgeneration help-desk,Rachana More,978-483689646,CMP0018,11,2011
+BK000474,COMPETITION,Team-oriented modular encoding,Lekha Nadig,978-558191201,CMP0113,6,2002
+BK000475,MAGAZINE,Fundamental solution-oriented focus group,Hemal Lall,978-506214915,CMP0106,6,1998
+BK000476,REFERENCE,Quality-focused human-resource throughput,Azaan Trivedi,978-829855009,CMP0124,7,2004
+BK000477,TEXTBOOK,Open-architected interactive ability,Hemang Raghavan,978-700105075,CMP0138,4,2014
+BK000478,MAGAZINE,Synergistic attitude-oriented installation,Logan Narayan,978-796574606,CMP0137,11,2004
+BK000479,FICTION,Networked context-sensitive system engine,Girindra Naik,978-403062969,CMP0011,4,2020
+BK000480,JOURNAL,Integrated needs-based budgetary management,Advay Kurian,978-346692414,CMP0037,9,2000
+BK000481,TEXTBOOK,Customer-focused optimizing middleware,Tristan Ahuja,978-798133137,CMP0036,6,2023
+BK000482,COMPETITION,Virtual modular time-frame,Zehaan Bath,978-467000971,CMP0050,8,1995
+BK000483,MAGAZINE,Synergized tangible Graphic Interface,Frederick Swaminathan,978-282074955,CMP0071,8,2000
+BK000484,FICTION,Inverse attitude-oriented intranet,Jacob Talwar,978-022655850,CMP0048,9,2003
+BK000485,COMPETITION,User-friendly bottom-line middleware,Om Yogi,978-717460273,CMP0021,3,2018
+BK000486,TEXTBOOK,Adaptive executive moderator,Farhan Khare,978-732772047,CMP0014,6,2008
+BK000487,COMPETITION,Cloned dedicated neural-net,Pahal Bassi,978-128878765,CMP0024,2,1996
+BK000488,TEXTBOOK,Multi-channeled system-worthy Internet solution,Anay Oza,978-402892981,CMP0130,8,2001
+BK000489,TEXTBOOK,Optional dedicated customer loyalty,Jairaj Madan,978-618083224,CMP0110,11,2012
+BK000490,TEXTBOOK,Compatible multimedia framework,Nathaniel Raman,978-196798844,CMP0114,8,2000
+BK000491,MAGAZINE,Business-focused tertiary hierarchy,Pranit Tank,978-403726022,CMP0074,8,2001
+BK000492,TEXTBOOK,Devolved background moratorium,Darsh Das,978-975607109,CMP0024,8,2016
+BK000493,FICTION,Devolved impactful secured line,Farhan Bhagat,978-414624690,CMP0029,5,2022
+BK000494,MAGAZINE,Up-sized bi-directional concept,Christopher Bhandari,978-344101762,CMP0001,4,1995
+BK000495,JOURNAL,Customer-focused asynchronous product,Chandresh Sood,978-466214315,CMP0037,8,2012
+BK000496,MAGAZINE,Centralized uniform adapter,Nidra Mital,978-946105890,CMP0007,3,2022
+BK000497,JOURNAL,Open-architected dynamic conglomeration,Diya Batra,978-628151821,CMP0131,5,2016
+BK000498,TEXTBOOK,Decentralized uniform function,Hredhaan Chandra,978-429809369,CMP0122,2,2006
+BK000499,COMPETITION,Cloned scalable functionalities,Veer Seth,978-618017562,CMP0099,8,2017
+BK000500,COMPETITION,Organized system-worthy array,Kavya Kalita,978-378405756,CMP0131,8,2018

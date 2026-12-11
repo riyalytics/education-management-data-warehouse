@@ -1,0 +1,221 @@
+campus_id,institution_id,campus_name,address,city,state,capacity
+CMP0001,INST0062,Raipur Campus 1,"31
+Sankar Zila",Raipur,West Bengal,3939
+CMP0002,INST0074,Gorakhpur Campus 2,"67
+Chaudhari Nagar",Gorakhpur,Punjab,845
+CMP0003,INST0083,Rajpur Sonarpur Campus 3,"51, Handa Ganj",Rajpur Sonarpur,Bihar,2773
+CMP0004,INST0033,Uluberia Campus 1,"72/62, Shere Road",Uluberia,Tamil Nadu,2668
+CMP0005,INST0097,Alwar Campus 2,"H.No. 781, Zachariah Nagar",Alwar,Rajasthan,4316
+CMP0006,INST0084,Bijapur Campus 3,"H.No. 326, Srivastava Chowk",Bijapur,Tamil Nadu,2421
+CMP0007,INST0079,Coimbatore Campus 1,"02, Agate Marg",Coimbatore,Haryana,2048
+CMP0008,INST0069,Bihar Sharif Campus 2,"H.No. 74
+Sur Marg",Bihar Sharif,Rajasthan,3269
+CMP0009,INST0025,Tadipatri Campus 3,"430, Bhat",Tadipatri,Haryana,1479
+CMP0010,INST0007,Tiruchirappalli Campus 1,"H.No. 097
+Wali Circle",Tiruchirappalli,Madhya Pradesh,870
+CMP0011,INST0044,Rajpur Sonarpur Campus 2,"H.No. 812, Bir Zila",Rajpur Sonarpur,Rajasthan,2493
+CMP0012,INST0017,Kota Campus 3,"19, Baral Ganj",Kota,Odisha,2201
+CMP0013,INST0061,Begusarai Campus 1,"99, Mutti Circle",Begusarai,Odisha,1316
+CMP0014,INST0034,Bhagalpur Campus 2,"534
+Deep Marg",Bhagalpur,Telangana,1964
+CMP0015,INST0051,Ballia Campus 3,"51
+Shanker Nagar",Ballia,Odisha,1958
+CMP0016,INST0074,Gorakhpur Campus 1,"H.No. 838, Deo Road",Gorakhpur,Punjab,1771
+CMP0017,INST0044,Rajpur Sonarpur Campus 2,"H.No. 354
+Sarma Street",Rajpur Sonarpur,Rajasthan,2021
+CMP0018,INST0019,Secunderabad Campus 3,"80/84
+Desai Zila",Secunderabad,Tamil Nadu,3491
+CMP0019,INST0024,Suryapet Campus 1,"H.No. 182
+Manda Road",Suryapet,Odisha,1625
+CMP0020,INST0080,Warangal Campus 2,"53/487, Behl Road",Warangal,Bihar,4754
+CMP0021,INST0068,Guna Campus 3,"64/005, Lala Street",Guna,Tamil Nadu,4598
+CMP0022,INST0086,Hazaribagh Campus 1,"78/680, Borra Zila",Hazaribagh,Madhya Pradesh,2508
+CMP0023,INST0078,Guwahati Campus 2,"05/98, Sani Street",Guwahati,Telangana,1776
+CMP0024,INST0047,Asansol Campus 3,"H.No. 450, Kade Path",Asansol,Maharashtra,2770
+CMP0025,INST0097,Alwar Campus 1,"15/869, Khalsa Street",Alwar,Rajasthan,4273
+CMP0026,INST0049,Kishanganj Campus 2,"602, Sabharwal Path",Kishanganj,Gujarat,3332
+CMP0027,INST0021,Varanasi Campus 3,"H.No. 21, Barad Marg",Varanasi,Telangana,4061
+CMP0028,INST0056,Kozhikode Campus 1,"375
+Kari Road",Kozhikode,Bihar,2757
+CMP0029,INST0077,Tezpur Campus 2,"H.No. 365, Boase Road",Tezpur,Telangana,3238
+CMP0030,INST0008,Muzaffarpur Campus 3,"H.No. 86
+Narula Circle",Muzaffarpur,Kerala,1583
+CMP0031,INST0018,Nadiad Campus 1,"H.No. 429, Barad Road",Nadiad,Uttar Pradesh,3727
+CMP0032,INST0004,Bongaigaon Campus 2,"65/56, Vaidya",Bongaigaon,Punjab,1171
+CMP0033,INST0060,Dehri Campus 3,"93, Basu Road",Dehri,Kerala,3535
+CMP0034,INST0051,Ballia Campus 1,"H.No. 883
+Sankar Path",Ballia,Odisha,4331
+CMP0035,INST0092,Chennai Campus 2,"59/514, More Circle",Chennai,Bihar,834
+CMP0036,INST0096,Kottayam Campus 3,"H.No. 64
+Datta Circle",Kottayam,Karnataka,3149
+CMP0037,INST0064,Durg Campus 1,"62, Mitra",Durg,West Bengal,656
+CMP0038,INST0063,Mau Campus 2,"04/43
+Nagy Marg",Mau,West Bengal,3683
+CMP0039,INST0059,Kavali Campus 3,"73
+Solanki Circle",Kavali,Haryana,605
+CMP0040,INST0053,Durgapur Campus 1,"14/895, Keer Zila",Durgapur,Odisha,4692
+CMP0041,INST0073,Unnao Campus 2,"320
+Konda Nagar",Unnao,Punjab,859
+CMP0042,INST0096,Kottayam Campus 3,"17/69
+Rajagopalan Ganj",Kottayam,Karnataka,4802
+CMP0043,INST0017,Kota Campus 1,"32
+Chhabra Nagar",Kota,Odisha,4044
+CMP0044,INST0041,Berhampur Campus 2,"287
+Krish Nagar",Berhampur,Haryana,3049
+CMP0045,INST0045,Rajpur Sonarpur Campus 3,"27, Nadig Circle",Rajpur Sonarpur,Punjab,3956
+CMP0046,INST0100,Latur Campus 1,"86/87
+Soman Street",Latur,Kerala,4016
+CMP0047,INST0094,Jabalpur Campus 2,"H.No. 34
+Sundaram Circle",Jabalpur,Telangana,4740
+CMP0048,INST0010,Bongaigaon Campus 3,"H.No. 71, Keer Road",Bongaigaon,Uttar Pradesh,1416
+CMP0049,INST0073,Unnao Campus 1,"H.No. 58
+Devi Zila",Unnao,Punjab,3032
+CMP0050,INST0006,Patna Campus 2,"623, Sachdeva Zila",Patna,Karnataka,656
+CMP0051,INST0053,Durgapur Campus 3,"H.No. 87
+Bhatia Marg",Durgapur,Odisha,3157
+CMP0052,INST0017,Kota Campus 1,"69, Rai Nagar",Kota,Odisha,1022
+CMP0053,INST0013,Chennai Campus 2,"H.No. 546
+Yohannan Marg",Chennai,Punjab,2911
+CMP0054,INST0001,Nagpur Campus 3,"34, Sunder Marg",Nagpur,Gujarat,2947
+CMP0055,INST0048,Kolhapur Campus 1,"56, Sibal Street",Kolhapur,Bihar,2436
+CMP0056,INST0068,Guna Campus 2,"80/69, Bala",Guna,Tamil Nadu,2708
+CMP0057,INST0073,Unnao Campus 3,"62/720, Raghavan Road",Unnao,Punjab,3866
+CMP0058,INST0093,Allahabad Campus 1,"755
+Mall Marg",Allahabad,Uttar Pradesh,4036
+CMP0059,INST0052,Mirzapur Campus 2,"H.No. 17
+Zacharia Nagar",Mirzapur,West Bengal,2562
+CMP0060,INST0024,Suryapet Campus 3,"H.No. 31, Balasubramanian Nagar",Suryapet,Odisha,3078
+CMP0061,INST0014,Bhusawal Campus 1,"092, Date Ganj",Bhusawal,Tamil Nadu,4669
+CMP0062,INST0085,Dindigul Campus 2,"19/374
+Ganesh Path",Dindigul,Rajasthan,774
+CMP0063,INST0079,Coimbatore Campus 3,"419, Muni Nagar",Coimbatore,Haryana,762
+CMP0064,INST0073,Unnao Campus 1,"31
+Kibe",Unnao,Punjab,621
+CMP0065,INST0049,Kishanganj Campus 2,"49/190, Walia Path",Kishanganj,Gujarat,3357
+CMP0066,INST0073,Unnao Campus 3,"51/850
+Suri Marg",Unnao,Punjab,2209
+CMP0067,INST0093,Allahabad Campus 1,"57, Saran Street",Allahabad,Uttar Pradesh,3916
+CMP0068,INST0021,Varanasi Campus 2,"84/987, Sarin Chowk",Varanasi,Telangana,3421
+CMP0069,INST0074,Gorakhpur Campus 3,"H.No. 31
+Seshadri Road",Gorakhpur,Punjab,1801
+CMP0070,INST0074,Gorakhpur Campus 1,"99, Nayar Marg",Gorakhpur,Punjab,4512
+CMP0071,INST0082,Bilaspur Campus 2,"52, Kala Chowk",Bilaspur,Telangana,3860
+CMP0072,INST0064,Durg Campus 3,"H.No. 54
+Majumdar",Durg,West Bengal,1498
+CMP0073,INST0080,Warangal Campus 1,"31/36, Khosla Chowk",Warangal,Bihar,1948
+CMP0074,INST0054,Mysore Campus 2,"77/014
+Ravel Ganj",Mysore,Telangana,1709
+CMP0075,INST0032,Bharatpur Campus 3,"H.No. 95, Wali Chowk",Bharatpur,Odisha,956
+CMP0076,INST0097,Alwar Campus 1,"85
+Setty Path",Alwar,Rajasthan,909
+CMP0077,INST0009,Kishanganj Campus 2,"H.No. 43
+Hans Zila",Kishanganj,Maharashtra,4693
+CMP0078,INST0056,Kozhikode Campus 3,"H.No. 823
+Sule Ganj",Kozhikode,Bihar,2301
+CMP0079,INST0074,Gorakhpur Campus 1,"98/941
+Minhas Ganj",Gorakhpur,Punjab,2039
+CMP0080,INST0013,Chennai Campus 2,"H.No. 24, Walla Nagar",Chennai,Punjab,3702
+CMP0081,INST0018,Nadiad Campus 3,"H.No. 00, Master Circle",Nadiad,Uttar Pradesh,2854
+CMP0082,INST0095,Bathinda Campus 1,"71/094, Srinivas Chowk",Bathinda,Bihar,4693
+CMP0083,INST0037,Ujjain Campus 2,"H.No. 20
+Sridhar Road",Ujjain,Bihar,3945
+CMP0084,INST0062,Raipur Campus 3,"H.No. 671, Bera",Raipur,West Bengal,2500
+CMP0085,INST0014,Bhusawal Campus 1,"941, Dani Ganj",Bhusawal,Tamil Nadu,2006
+CMP0086,INST0066,Delhi Campus 2,"99/38
+Seshadri Marg",Delhi,Madhya Pradesh,4935
+CMP0087,INST0001,Nagpur Campus 3,"H.No. 96
+Bhasin Road",Nagpur,Gujarat,3645
+CMP0088,INST0085,Dindigul Campus 1,"341, Khatri Street",Dindigul,Rajasthan,4765
+CMP0089,INST0043,Agartala Campus 2,"12/06, Singhal Chowk",Agartala,Maharashtra,768
+CMP0090,INST0028,Ambattur Campus 3,"H.No. 344
+Bobal Chowk",Ambattur,Telangana,4282
+CMP0091,INST0088,Kamarhati Campus 1,"H.No. 93, Contractor Marg",Kamarhati,West Bengal,3257
+CMP0092,INST0013,Chennai Campus 2,"24/210, Mohanty Street",Chennai,Punjab,785
+CMP0093,INST0048,Kolhapur Campus 3,"17
+Rau Road",Kolhapur,Bihar,3023
+CMP0094,INST0004,Bongaigaon Campus 1,"87/71
+Baral",Bongaigaon,Punjab,3493
+CMP0095,INST0055,Bhubaneswar Campus 2,"59/401
+Bail Ganj",Bhubaneswar,Odisha,259
+CMP0096,INST0010,Bongaigaon Campus 3,"02/78
+Mall Chowk",Bongaigaon,Uttar Pradesh,2380
+CMP0097,INST0073,Unnao Campus 1,"67/17, Rege Path",Unnao,Punjab,4161
+CMP0098,INST0044,Rajpur Sonarpur Campus 2,"H.No. 12
+Sabharwal Path",Rajpur Sonarpur,Rajasthan,1617
+CMP0099,INST0097,Alwar Campus 3,"H.No. 68
+Sha Nagar",Alwar,Rajasthan,2401
+CMP0100,INST0032,Bharatpur Campus 1,"H.No. 45, Raval Zila",Bharatpur,Odisha,2323
+CMP0101,INST0002,Sambalpur Campus 2,"87/603, Pathak Circle",Sambalpur,Rajasthan,1649
+CMP0102,INST0052,Mirzapur Campus 3,"70/348
+Mani Street",Mirzapur,West Bengal,4608
+CMP0103,INST0074,Gorakhpur Campus 1,"71/093
+Mukhopadhyay Street",Gorakhpur,Punjab,3950
+CMP0104,INST0055,Bhubaneswar Campus 2,"61/31, Dalal Chowk",Bhubaneswar,Odisha,730
+CMP0105,INST0040,Anantapur Campus 3,"48, Sagar Road",Anantapur,Tamil Nadu,4985
+CMP0106,INST0005,Gudivada Campus 1,"37
+Dhillon Circle",Gudivada,Karnataka,4420
+CMP0107,INST0069,Bihar Sharif Campus 2,"982
+Majumdar Zila",Bihar Sharif,Rajasthan,1562
+CMP0108,INST0078,Guwahati Campus 3,"H.No. 84
+Mandal Nagar",Guwahati,Telangana,4217
+CMP0109,INST0005,Gudivada Campus 1,"97/27
+Sule Circle",Gudivada,Karnataka,710
+CMP0110,INST0067,Orai Campus 2,"H.No. 88
+Shah Marg",Orai,Maharashtra,4995
+CMP0111,INST0003,Kolhapur Campus 3,"396
+Roy Ganj",Kolhapur,Delhi,3395
+CMP0112,INST0014,Bhusawal Campus 1,"H.No. 76, Doshi Marg",Bhusawal,Tamil Nadu,3320
+CMP0113,INST0063,Mau Campus 2,"H.No. 289
+Chaudhry Path",Mau,West Bengal,634
+CMP0114,INST0069,Bihar Sharif Campus 3,"H.No. 870
+Rout Street",Bihar Sharif,Rajasthan,4505
+CMP0115,INST0087,Jamshedpur Campus 1,"H.No. 745, Rao",Jamshedpur,Haryana,339
+CMP0116,INST0025,Tadipatri Campus 2,"H.No. 86, Sura Path",Tadipatri,Haryana,1355
+CMP0117,INST0046,Tenali Campus 3,"13/43, Saraf Zila",Tenali,Maharashtra,886
+CMP0118,INST0086,Hazaribagh Campus 1,"17/240, Nair Nagar",Hazaribagh,Madhya Pradesh,3928
+CMP0119,INST0081,Jamalpur Campus 2,"H.No. 55, Dhingra Marg",Jamalpur,Gujarat,1151
+CMP0120,INST0002,Sambalpur Campus 3,"69/22, Brar Street",Sambalpur,Rajasthan,4571
+CMP0121,INST0029,Vijayawada Campus 1,"37/92
+Shenoy Ganj",Vijayawada,Karnataka,3350
+CMP0122,INST0091,Giridih Campus 2,"40
+Mani Chowk",Giridih,Kerala,373
+CMP0123,INST0001,Nagpur Campus 3,"H.No. 759, Samra Road",Nagpur,Gujarat,226
+CMP0124,INST0016,Thrissur Campus 1,"43
+Subramanian Marg",Thrissur,Punjab,447
+CMP0125,INST0082,Bilaspur Campus 2,"695, Merchant",Bilaspur,Telangana,3108
+CMP0126,INST0099,Aurangabad Campus 3,"H.No. 640
+Bawa",Aurangabad,Delhi,4047
+CMP0127,INST0097,Alwar Campus 1,"H.No. 39
+Kanda Path",Alwar,Rajasthan,1345
+CMP0128,INST0029,Vijayawada Campus 2,"42/10, Sastry Road",Vijayawada,Karnataka,4277
+CMP0129,INST0025,Tadipatri Campus 3,"52/14, Sagar Path",Tadipatri,Haryana,474
+CMP0130,INST0067,Orai Campus 1,"285, Thaker Circle",Orai,Maharashtra,4044
+CMP0131,INST0097,Alwar Campus 2,"474
+Contractor Path",Alwar,Rajasthan,4653
+CMP0132,INST0013,Chennai Campus 3,"H.No. 236
+Pau Circle",Chennai,Punjab,3906
+CMP0133,INST0085,Dindigul Campus 1,"04, Dasgupta Circle",Dindigul,Rajasthan,3550
+CMP0134,INST0082,Bilaspur Campus 2,"H.No. 49
+Prabhu Marg",Bilaspur,Telangana,4222
+CMP0135,INST0045,Rajpur Sonarpur Campus 3,"37/098, Kant Path",Rajpur Sonarpur,Punjab,392
+CMP0136,INST0046,Tenali Campus 1,"74/612, Barad Nagar",Tenali,Maharashtra,1168
+CMP0137,INST0012,Giridih Campus 2,"11
+Yogi Ganj",Giridih,Uttar Pradesh,799
+CMP0138,INST0070,Jamnagar Campus 3,"75, Saini Circle",Jamnagar,Haryana,2621
+CMP0139,INST0054,Mysore Campus 1,"17, Reddy",Mysore,Telangana,3776
+CMP0140,INST0055,Bhubaneswar Campus 2,"H.No. 537
+Keer Chowk",Bhubaneswar,Odisha,3224
+CMP0141,INST0009,Kishanganj Campus 3,"H.No. 585
+Rao Nagar",Kishanganj,Maharashtra,4285
+CMP0142,INST0045,Rajpur Sonarpur Campus 1,"171
+Bail Ganj",Rajpur Sonarpur,Punjab,945
+CMP0143,INST0082,Bilaspur Campus 2,"H.No. 32, Jha",Bilaspur,Telangana,3726
+CMP0144,INST0006,Patna Campus 3,"39/33, Divan Path",Patna,Karnataka,1126
+CMP0145,INST0002,Sambalpur Campus 1,"H.No. 22, Krishna Circle",Sambalpur,Rajasthan,1499
+CMP0146,INST0010,Bongaigaon Campus 2,"H.No. 020, Khanna Path",Bongaigaon,Uttar Pradesh,3607
+CMP0147,INST0053,Durgapur Campus 3,"H.No. 240
+Sama Street",Durgapur,Odisha,4904
+CMP0148,INST0075,Aizawl Campus 1,"17/758, Chopra",Aizawl,Karnataka,3135
+CMP0149,INST0051,Ballia Campus 2,"39/08
+Shanker Road",Ballia,Odisha,461
+CMP0150,INST0008,Muzaffarpur Campus 3,"H.No. 766, Swaminathan Zila",Muzaffarpur,Kerala,3158

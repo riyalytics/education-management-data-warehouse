@@ -1,0 +1,251 @@
+company_id,company_name,industry,city,company_size
+CMPY0001,Balan-Sane,EDTECH,Ghaziabad,MID
+CMPY0002,"Kale, Samra and Nayar",MANUFACTURING,Udaipur,MID
+CMPY0003,"Sagar, Warrior and Rama",MANUFACTURING,Nangloi Jat,STARTUP
+CMPY0004,Sood and Sons,IT_SERVICES,North Dumdum,STARTUP
+CMPY0005,Bhargava Inc,PRODUCT,Naihati,MID
+CMPY0006,Batra and Sons,PRODUCT,Jamalpur,STARTUP
+CMPY0007,"Dhar, Wason and Kari",PRODUCT,Faridabad,STARTUP
+CMPY0008,Rao-Cheema,MANUFACTURING,Karimnagar,MID
+CMPY0009,Saini-Khatri,MANUFACTURING,Lucknow,MID
+CMPY0010,Ahluwalia-Saxena,BANKING,Khora ,MNC
+CMPY0011,Kalita PLC,MANUFACTURING,Rourkela,MNC
+CMPY0012,Srivastava PLC,EDTECH,Tiruvottiyur,STARTUP
+CMPY0013,Koshy-Ravel,CONSULTING,Shivpuri,STARTUP
+CMPY0014,"Narayan, Mani and Ray",MANUFACTURING,Ujjain,MNC
+CMPY0015,Shroff-Jaggi,BANKING,Saharanpur,LARGE
+CMPY0016,Hari-Rajan,BANKING,Sri Ganganagar,MID
+CMPY0017,"Samra, Patel and Pillay",PRODUCT,Nangloi Jat,MID
+CMPY0018,Saini Group,CONSULTING,Nizamabad,MNC
+CMPY0019,"Yohannan, Sehgal and Bhattacharyya",BANKING,Rajpur Sonarpur,MNC
+CMPY0020,Peri-Pillai,EDTECH,Bettiah,MNC
+CMPY0021,Kumar-Prasad,MANUFACTURING,Tezpur,MNC
+CMPY0022,"Setty, Bose and Brar",IT_SERVICES,Tenali,MNC
+CMPY0023,Nagi-Dugar,MANUFACTURING,Mau,LARGE
+CMPY0024,Dada PLC,MANUFACTURING,Ozhukarai,MNC
+CMPY0025,Doctor-Solanki,MANUFACTURING,Pali,STARTUP
+CMPY0026,"Joshi, Arora and Thakur",BANKING,Junagadh,MNC
+CMPY0027,Sha and Sons,CONSULTING,Tadipatri,MID
+CMPY0028,"Nagy, Bedi and Jani",PRODUCT,Sirsa,MID
+CMPY0029,Dugar Inc,MANUFACTURING,Malegaon,LARGE
+CMPY0030,"Kaul, Butala and Ravi",BANKING,Bhilai,LARGE
+CMPY0031,Kalita and Sons,CONSULTING,Bihar Sharif,MNC
+CMPY0032,"Bansal, Narain and Pandya",BANKING,Bareilly,MID
+CMPY0033,"Parekh, Srinivasan and Bhavsar",IT_SERVICES,Naihati,MID
+CMPY0034,"Biswas, Pandya and Dar",EDTECH,Nagercoil,MID
+CMPY0035,Chacko PLC,PRODUCT,Srikakulam,LARGE
+CMPY0036,Saxena-Ray,CONSULTING,Srikakulam,STARTUP
+CMPY0037,Prabhakar-Yogi,MANUFACTURING,Ghaziabad,MNC
+CMPY0038,Gandhi and Sons,MANUFACTURING,Delhi,MID
+CMPY0039,"Doshi, Choudhary and Divan",EDTECH,Gwalior,MNC
+CMPY0040,Kulkarni Inc,PRODUCT,Jorhat,MID
+CMPY0041,"Narayan, Nadkarni and Dhaliwal",IT_SERVICES,Akola,MID
+CMPY0042,"Kothari, Karnik and Issac",PRODUCT,Morbi,MID
+CMPY0043,Pradhan and Sons,BANKING,Chinsurah,MNC
+CMPY0044,Chokshi Inc,IT_SERVICES,Bhavnagar,LARGE
+CMPY0045,Sengupta-Chander,PRODUCT,Raiganj,MID
+CMPY0046,"Sundaram, Chowdhury and Comar",IT_SERVICES,Kollam,MID
+CMPY0047,Shetty-Jha,IT_SERVICES,Chinsurah,MID
+CMPY0048,Kothari Group,BANKING,Kirari Suleman Nagar,STARTUP
+CMPY0049,Parmer-Devan,EDTECH,Bhimavaram,LARGE
+CMPY0050,"Nagarajan, Chaudhari and Bhavsar",IT_SERVICES,Silchar,MNC
+CMPY0051,Bal-Ranganathan,BANKING,Mysore,MID
+CMPY0052,Mandal Group,EDTECH,Delhi,LARGE
+CMPY0053,Kala-Pai,MANUFACTURING,Aurangabad,MID
+CMPY0054,Deep-Kale,CONSULTING,Satara,MID
+CMPY0055,"Ahluwalia, Sunder and Dhillon",EDTECH,Kota,STARTUP
+CMPY0056,Butala LLC,BANKING,Rohtak,STARTUP
+CMPY0057,Madan Ltd,MANUFACTURING,Gopalpur,MID
+CMPY0058,Kota-Sheth,PRODUCT,Mumbai,MID
+CMPY0059,"Kuruvilla, Mittal and Ramesh",MANUFACTURING,Jalna,MID
+CMPY0060,Lad PLC,IT_SERVICES,Bhiwani,MNC
+CMPY0061,Venkatesh Group,EDTECH,Patiala,LARGE
+CMPY0062,Suri-Vohra,PRODUCT,Uluberia,MID
+CMPY0063,"Choudhary, Oza and Sangha",CONSULTING,Rajkot,STARTUP
+CMPY0064,Balan Group,PRODUCT,Loni,MID
+CMPY0065,"Varma, Parekh and Kamdar",EDTECH,Dehradun,MNC
+CMPY0066,Murty-Sundaram,CONSULTING,Erode,LARGE
+CMPY0067,Bali PLC,PRODUCT,Sultan Pur Majra,STARTUP
+CMPY0068,Cheema and Sons,PRODUCT,Tinsukia,LARGE
+CMPY0069,Ravi-Nazareth,BANKING,Serampore,LARGE
+CMPY0070,Aggarwal-Sheth,IT_SERVICES,Raiganj,STARTUP
+CMPY0071,Dugal-Zachariah,MANUFACTURING,Saharanpur,STARTUP
+CMPY0072,"Choudhry, Narang and Mallick",IT_SERVICES,Berhampur,MNC
+CMPY0073,Sampath PLC,MANUFACTURING,Patiala,MID
+CMPY0074,Wable Group,MANUFACTURING,Jammu,LARGE
+CMPY0075,Kulkarni Inc,EDTECH,Amritsar,MID
+CMPY0076,Randhawa Ltd,IT_SERVICES,Bhusawal,MNC
+CMPY0077,Mammen-Kibe,EDTECH,Thane,MID
+CMPY0078,Parmar Group,BANKING,Allahabad,MID
+CMPY0079,"Raj, Radhakrishnan and Raval",IT_SERVICES,Kollam,MNC
+CMPY0080,"Madan, Khurana and Krishna",IT_SERVICES,Hospet,STARTUP
+CMPY0081,"Lad, Nadkarni and Keer",BANKING,Nagaon,LARGE
+CMPY0082,Seshadri Inc,CONSULTING,Bijapur,MID
+CMPY0083,"Sani, Ahuja and Rout",IT_SERVICES,Unnao,STARTUP
+CMPY0084,"Varughese, Walia and Varkey",PRODUCT,Aurangabad,LARGE
+CMPY0085,"Ahuja, Nagy and Shah",PRODUCT,Sambhal,STARTUP
+CMPY0086,"Chakraborty, Jayaraman and Dave",IT_SERVICES,Chandigarh,LARGE
+CMPY0087,Purohit and Sons,IT_SERVICES,Coimbatore,MNC
+CMPY0088,"Rai, Venkataraman and Vyas",PRODUCT,Bhopal,MID
+CMPY0089,Lad Group,CONSULTING,Adoni,MNC
+CMPY0090,Chhabra-Goswami,CONSULTING,Suryapet,MID
+CMPY0091,Bajaj LLC,CONSULTING,Burhanpur,MID
+CMPY0092,Soman-Mitter,CONSULTING,Sri Ganganagar,LARGE
+CMPY0093,Bhasin Inc,IT_SERVICES,Ghaziabad,LARGE
+CMPY0094,Bera-Kannan,CONSULTING,Darbhanga,LARGE
+CMPY0095,Mammen-Bhavsar,PRODUCT,Malda,STARTUP
+CMPY0096,"Gole, Bahl and Ramakrishnan",CONSULTING,Secunderabad,LARGE
+CMPY0097,"Bose, Prabhakar and Pau",BANKING,Bidhannagar,LARGE
+CMPY0098,Nagy-Sur,BANKING,Alwar,MID
+CMPY0099,"Thakur, Mangal and Saxena",IT_SERVICES,Thoothukudi,LARGE
+CMPY0100,Srivastava PLC,EDTECH,Panihati,MID
+CMPY0101,"Ramanathan, Kale and Sha",MANUFACTURING,Karaikudi,LARGE
+CMPY0102,"Kurian, Madan and Tripathi",PRODUCT,Kota,MID
+CMPY0103,Arora Group,BANKING,Erode,MNC
+CMPY0104,Lad Group,PRODUCT,Siwan,MID
+CMPY0105,Vyas Inc,MANUFACTURING,Agra,LARGE
+CMPY0106,Iyer Inc,BANKING,Kolkata,STARTUP
+CMPY0107,Chad LLC,CONSULTING,Ulhasnagar,MNC
+CMPY0108,"Sandal, Choudhury and Gara",MANUFACTURING,Raiganj,MID
+CMPY0109,Deo-Raval,PRODUCT,Alappuzha,STARTUP
+CMPY0110,Maharaj and Sons,BANKING,Raichur,STARTUP
+CMPY0111,Ganguly Ltd,BANKING,Srikakulam,LARGE
+CMPY0112,"Chawla, Ramakrishnan and Trivedi",CONSULTING,Mahbubnagar,MID
+CMPY0113,"Dhillon, Cherian and Ben",PRODUCT,Kollam,MNC
+CMPY0114,"Goyal, Kapadia and Viswanathan",CONSULTING,Purnia,STARTUP
+CMPY0115,Vohra Inc,PRODUCT,Vijayawada,LARGE
+CMPY0116,Srinivas Ltd,MANUFACTURING,Firozabad,STARTUP
+CMPY0117,Thaker-Manda,MANUFACTURING,Belgaum,MNC
+CMPY0118,Thaman LLC,IT_SERVICES,Bettiah,MID
+CMPY0119,Palla-Mohan,MANUFACTURING,Jodhpur,MID
+CMPY0120,Mammen-Wadhwa,EDTECH,Ludhiana,MNC
+CMPY0121,Ram-Kulkarni,BANKING,Cuttack,STARTUP
+CMPY0122,Sampath-Bhat,CONSULTING,Gandhidham,LARGE
+CMPY0123,"Viswanathan, Ravi and Bajaj",MANUFACTURING,Bhavnagar,MNC
+CMPY0124,"Panchal, Bansal and Kumar",IT_SERVICES,Udaipur,LARGE
+CMPY0125,Korpal and Sons,PRODUCT,Nagercoil,STARTUP
+CMPY0126,Lal Inc,MANUFACTURING,Lucknow,LARGE
+CMPY0127,"Batra, Narain and Mital",CONSULTING,Gopalpur,STARTUP
+CMPY0128,Dutt Ltd,CONSULTING,Naihati,MNC
+CMPY0129,Gole LLC,CONSULTING,Chittoor,STARTUP
+CMPY0130,Malhotra-Natarajan,BANKING,Udaipur,MID
+CMPY0131,Ben-Dutt,PRODUCT,Jamnagar,MNC
+CMPY0132,"Balan, Dugal and Ramanathan",PRODUCT,Dhule,MNC
+CMPY0133,Palla Inc,EDTECH,Dewas,STARTUP
+CMPY0134,Peri and Sons,PRODUCT,Pallavaram,STARTUP
+CMPY0135,Zachariah-Rajagopal,IT_SERVICES,Salem,MID
+CMPY0136,Goda PLC,CONSULTING,Kurnool,STARTUP
+CMPY0137,"Sunder, Bhalla and Rai",PRODUCT,Udaipur,MID
+CMPY0138,Rama and Sons,EDTECH,Rewa,STARTUP
+CMPY0139,"Dhar, Bhakta and Madan",BANKING,Warangal,MID
+CMPY0140,Kumar and Sons,CONSULTING,Uluberia,STARTUP
+CMPY0141,Anand LLC,IT_SERVICES,Bijapur,MNC
+CMPY0142,Bali-Ganguly,EDTECH,Mira-Bhayandar,LARGE
+CMPY0143,Sundaram-Agarwal,EDTECH,Hindupur,MNC
+CMPY0144,Mohanty-Singhal,IT_SERVICES,Mysore,MNC
+CMPY0145,Sahni Ltd,IT_SERVICES,Singrauli,MID
+CMPY0146,"Krishnan, Mand and Dash",IT_SERVICES,Gandhinagar,STARTUP
+CMPY0147,"Suri, Manda and Bora",MANUFACTURING,Srinagar,MID
+CMPY0148,Dyal and Sons,MANUFACTURING,Pudukkottai,MID
+CMPY0149,Hari LLC,EDTECH,Kollam,STARTUP
+CMPY0150,"Varughese, Sahota and Krishna",MANUFACTURING,Surendranagar Dudhrej,LARGE
+CMPY0151,"Wadhwa, Bhalla and D’Alia",EDTECH,Bhiwandi,MID
+CMPY0152,Ghosh-Narula,BANKING,Nadiad,STARTUP
+CMPY0153,"Varty, Bhagat and Taneja",BANKING,Ghaziabad,MNC
+CMPY0154,Sachdev-Goswami,EDTECH,Munger,STARTUP
+CMPY0155,Ram-Shukla,CONSULTING,Jaipur,MID
+CMPY0156,Krishna-Ganesh,MANUFACTURING,Chinsurah,MNC
+CMPY0157,Hans Inc,BANKING,Gandhinagar,STARTUP
+CMPY0158,Lala-Divan,PRODUCT,Bidar,LARGE
+CMPY0159,"Kuruvilla, Wable and Choudhary",EDTECH,Tiruchirappalli,LARGE
+CMPY0160,"Ganguly, Parekh and Basu",PRODUCT,Dehri,LARGE
+CMPY0161,Dhingra and Sons,CONSULTING,Guntakal,LARGE
+CMPY0162,Choudhry Inc,PRODUCT,Ulhasnagar,STARTUP
+CMPY0163,Shankar-Patla,PRODUCT,Anantapuram,STARTUP
+CMPY0164,"Kadakia, Bhat and Majumdar",MANUFACTURING,Hyderabad,MID
+CMPY0165,Bhalla PLC,EDTECH,Sri Ganganagar,MNC
+CMPY0166,"Bir, Gole and Dara",EDTECH,Kakinada,MNC
+CMPY0167,Karpe-Kar,PRODUCT,Akola,LARGE
+CMPY0168,Cheema-Rajagopal,IT_SERVICES,Coimbatore,MNC
+CMPY0169,Bhavsar PLC,PRODUCT,Jamshedpur,LARGE
+CMPY0170,"Patla, Banerjee and Dey",EDTECH,Khammam,STARTUP
+CMPY0171,Brahmbhatt-Choudhry,BANKING,Dhule,LARGE
+CMPY0172,"Raval, Babu and Sundaram",PRODUCT,Thrissur,LARGE
+CMPY0173,"Bansal, Arya and Panchal",CONSULTING,Meerut,MID
+CMPY0174,Rastogi-Goda,EDTECH,Madurai,LARGE
+CMPY0175,Babu-Pall,PRODUCT,Tezpur,MNC
+CMPY0176,De Inc,MANUFACTURING,Sultan Pur Majra,STARTUP
+CMPY0177,"Kanda, Memon and Bath",CONSULTING,Madhyamgram,STARTUP
+CMPY0178,"Banik, Kar and Tandon",BANKING,Shahjahanpur,LARGE
+CMPY0179,"Sabharwal, Sankaran and Tata",MANUFACTURING,Amravati,LARGE
+CMPY0180,"Kar, Dani and Raghavan",CONSULTING,Rohtak,MID
+CMPY0181,Baral-Mukhopadhyay,BANKING,Kurnool,MNC
+CMPY0182,Bhatt-Chacko,IT_SERVICES,Mehsana,MNC
+CMPY0183,"More, Chadha and Chowdhury",CONSULTING,Sikar,LARGE
+CMPY0184,Mall-Mistry,EDTECH,Rohtak,MNC
+CMPY0185,Thakur LLC,PRODUCT,Dibrugarh,MNC
+CMPY0186,Menon PLC,EDTECH,Bahraich,STARTUP
+CMPY0187,"Kulkarni, Bawa and Gaba",IT_SERVICES,Kakinada,LARGE
+CMPY0188,"Mangat, Bawa and Rao",BANKING,Dehradun,MID
+CMPY0189,"Kari, Joshi and Munshi",CONSULTING,Rohtak,LARGE
+CMPY0190,"Tara, Manne and Raval",MANUFACTURING,Udaipur,STARTUP
+CMPY0191,Viswanathan and Sons,IT_SERVICES,Srikakulam,STARTUP
+CMPY0192,Dhar-Gara,MANUFACTURING,Shahjahanpur,MNC
+CMPY0193,Khatri-Suri,EDTECH,Khammam,STARTUP
+CMPY0194,Majumdar and Sons,MANUFACTURING,Vellore,STARTUP
+CMPY0195,Bava and Sons,IT_SERVICES,Kulti,STARTUP
+CMPY0196,"Zacharia, Gopal and Dubey",MANUFACTURING,Darbhanga,MNC
+CMPY0197,"Kibe, Patil and Dugar",MANUFACTURING,Patna,STARTUP
+CMPY0198,"Samra, Mukhopadhyay and Saran",PRODUCT,Sikar,STARTUP
+CMPY0199,Buch-Krishna,MANUFACTURING,Buxar,MID
+CMPY0200,Mohanty-Edwin,IT_SERVICES,Malda,LARGE
+CMPY0201,"Bhavsar, Sehgal and Patil",CONSULTING,Asansol,MNC
+CMPY0202,Bakshi-Bhalla,CONSULTING,Alappuzha,MNC
+CMPY0203,Banik Group,BANKING,Machilipatnam,MID
+CMPY0204,"Bath, Goswami and Gokhale",EDTECH,Chennai,MNC
+CMPY0205,"Patla, Chaudry and Ganesh",BANKING,Anantapur,MID
+CMPY0206,"Sathe, Raju and Acharya",CONSULTING,Solapur,STARTUP
+CMPY0207,"Dyal, Wali and Kapadia",IT_SERVICES,Bhilai,STARTUP
+CMPY0208,"Viswanathan, Halder and Kale",BANKING,Sambalpur,MID
+CMPY0209,Mittal-Sengupta,IT_SERVICES,Bhiwani,MID
+CMPY0210,"Deol, Manda and Varghese",MANUFACTURING,Bikaner,MNC
+CMPY0211,"Hayre, Babu and Wable",IT_SERVICES,Thanjavur,MNC
+CMPY0212,Walla Group,IT_SERVICES,Loni,STARTUP
+CMPY0213,Basu LLC,CONSULTING,Kanpur,LARGE
+CMPY0214,Wali Inc,PRODUCT,Farrukhabad,MNC
+CMPY0215,Chauhan Ltd,EDTECH,Ichalkaranji,STARTUP
+CMPY0216,"Ranganathan, Nori and Tata",EDTECH,Mango,MID
+CMPY0217,"Chaudhari, Butala and Apte",PRODUCT,Naihati,MNC
+CMPY0218,"Palan, Ramakrishnan and Dutta",IT_SERVICES,Panipat,MNC
+CMPY0219,Badami-Bahl,CONSULTING,Muzaffarnagar,LARGE
+CMPY0220,Choudhry Inc,IT_SERVICES,Dehri,STARTUP
+CMPY0221,Thakkar LLC,IT_SERVICES,Bally,MNC
+CMPY0222,Shanker-Choudhary,BANKING,Tiruppur,MNC
+CMPY0223,"Vala, Mital and Borra",IT_SERVICES,Dewas,MNC
+CMPY0224,"Rana, Kalita and Sridhar",CONSULTING,Kumbakonam,MNC
+CMPY0225,Pal LLC,PRODUCT,Morbi,LARGE
+CMPY0226,Kibe-Virk,PRODUCT,Satara,MID
+CMPY0227,Comar-Rege,IT_SERVICES,Unnao,MNC
+CMPY0228,Khosla-Mander,EDTECH,Darbhanga,MID
+CMPY0229,"Goyal, Varma and Wadhwa",IT_SERVICES,Bhimavaram,MNC
+CMPY0230,"Modi, Hayer and Edwin",EDTECH,Alappuzha,MID
+CMPY0231,Malhotra PLC,IT_SERVICES,Durgapur,LARGE
+CMPY0232,Walla-Pingle,IT_SERVICES,Fatehpur,MID
+CMPY0233,"Chauhan, Ramesh and Sheth",IT_SERVICES,Bhimavaram,STARTUP
+CMPY0234,Ray Group,BANKING,Visakhapatnam,MID
+CMPY0235,Varma LLC,PRODUCT,Nadiad,LARGE
+CMPY0236,Behl-Bhandari,MANUFACTURING,Agartala,MID
+CMPY0237,"Parsa, Iyengar and Randhawa",IT_SERVICES,Nellore,LARGE
+CMPY0238,"Setty, Agrawal and Tailor",EDTECH,Bongaigaon,LARGE
+CMPY0239,Chowdhury Group,MANUFACTURING,Giridih,LARGE
+CMPY0240,"Parmer, Parsa and Natarajan",CONSULTING,Bangalore,MID
+CMPY0241,"Halder, Khatri and Bal",MANUFACTURING,Bhopal,STARTUP
+CMPY0242,Sawhney-Golla,EDTECH,Anantapur,LARGE
+CMPY0243,Hans-Dani,IT_SERVICES,Hospet,LARGE
+CMPY0244,Mutti LLC,BANKING,Gandhinagar,LARGE
+CMPY0245,"Sarkar, Madan and Kadakia",MANUFACTURING,Ambala,MID
+CMPY0246,"Master, Venkataraman and Kalita",EDTECH,Ahmedabad,STARTUP
+CMPY0247,Bahl-Karnik,PRODUCT,Allahabad,MID
+CMPY0248,"Puri, Chatterjee and Prabhu",CONSULTING,Panvel,STARTUP
+CMPY0249,Comar-Pathak,MANUFACTURING,Durg,MID
+CMPY0250,Suresh-Lad,EDTECH,Nangloi Jat,MID

@@ -1,0 +1,401 @@
+supplier_id,supplier_name,category,city,state,status
+SUP00001,Sant and Sons,LAB_EQUIPMENT,Dehradun,Kerala,ACTIVE
+SUP00002,Vyas-Barad,STATIONERY,Phusro,Maharashtra,INACTIVE
+SUP00003,"Sood, Soman and Kala",LAB_EQUIPMENT,Kottayam,Haryana,ACTIVE
+SUP00004,Chaudhary-Narasimhan,STATIONERY,Saharanpur,Uttar Pradesh,ACTIVE
+SUP00005,"Savant, Bhandari and Kaur",FURNITURE,Ujjain,Delhi,ACTIVE
+SUP00006,"Nath, Mammen and Sheth",TRANSPORT,Warangal,Karnataka,ACTIVE
+SUP00007,Zacharia PLC,TRANSPORT,Sangli-Miraj & Kupwad,Delhi,ACTIVE
+SUP00008,"Sawhney, Gill and Rana",IT_EQUIPMENT,Gaya,Delhi,ACTIVE
+SUP00009,"Bakshi, Rattan and Gopal",LAB_EQUIPMENT,Akola,Telangana,ACTIVE
+SUP00010,"Bhardwaj, Bala and Gala",FURNITURE,Madanapalle,Rajasthan,ACTIVE
+SUP00011,Sibal-Choudhary,LAB_EQUIPMENT,Kollam,Kerala,ACTIVE
+SUP00012,Iyer PLC,LAB_EQUIPMENT,Morena,Tamil Nadu,INACTIVE
+SUP00013,Bera-Sarkar,LAB_EQUIPMENT,Parbhani,Rajasthan,ACTIVE
+SUP00014,"Wason, Joshi and Gopal",IT_EQUIPMENT,Solapur,Telangana,ACTIVE
+SUP00015,"Menon, Natarajan and Dey",STATIONERY,Tinsukia,Delhi,ACTIVE
+SUP00016,"Comar, Shere and Kohli",STATIONERY,Dhanbad,Gujarat,ACTIVE
+SUP00017,Karpe Group,TRANSPORT,Shimla,Rajasthan,INACTIVE
+SUP00018,Natarajan-Sandal,TRANSPORT,Rajahmundry,Madhya Pradesh,ACTIVE
+SUP00019,Banerjee LLC,FURNITURE,Orai,Telangana,ACTIVE
+SUP00020,Banerjee LLC,TRANSPORT,Tadepalligudem,Bihar,ACTIVE
+SUP00021,Kulkarni-Lall,FURNITURE,Kota,Maharashtra,ACTIVE
+SUP00022,Bora LLC,LAB_EQUIPMENT,Akola,Punjab,ACTIVE
+SUP00023,"Kapadia, Saha and Rau",LAB_EQUIPMENT,Sambhal,Karnataka,ACTIVE
+SUP00024,Murty-Lalla,TRANSPORT,Sultan Pur Majra,Gujarat,ACTIVE
+SUP00025,Srivastava PLC,TRANSPORT,Kulti,Bihar,ACTIVE
+SUP00026,"Korpal, More and Purohit",FURNITURE,Satna,Rajasthan,ACTIVE
+SUP00027,Munshi-Edwin,TRANSPORT,Kozhikode,Gujarat,ACTIVE
+SUP00028,"Suri, Om and Sagar",LAB_EQUIPMENT,Bijapur,Delhi,ACTIVE
+SUP00029,Nagy Inc,TRANSPORT,Satara,Telangana,ACTIVE
+SUP00030,Upadhyay-Sandhu,LAB_EQUIPMENT,Udaipur,Madhya Pradesh,ACTIVE
+SUP00031,Keer and Sons,STATIONERY,Ujjain,Haryana,ACTIVE
+SUP00032,Natt-Singh,IT_EQUIPMENT,Jalandhar,Delhi,ACTIVE
+SUP00033,"Gour, Chaudhari and Subramaniam",IT_EQUIPMENT,Bilaspur,Punjab,ACTIVE
+SUP00034,"Banik, Narang and Purohit",IT_EQUIPMENT,Ujjain,Tamil Nadu,ACTIVE
+SUP00035,"Barad, Sachdeva and Sridhar",FURNITURE,Nagpur,Kerala,ACTIVE
+SUP00036,Dada LLC,IT_EQUIPMENT,Ozhukarai,Tamil Nadu,ACTIVE
+SUP00037,Minhas and Sons,IT_EQUIPMENT,Alwar,Haryana,ACTIVE
+SUP00038,"Mall, Sunder and Nigam",STATIONERY,Nagaon,Uttar Pradesh,ACTIVE
+SUP00039,"Om, Dyal and Sathe",STATIONERY,Vijayanagaram,Rajasthan,ACTIVE
+SUP00040,Mani-Bala,TRANSPORT,Rohtak,Delhi,ACTIVE
+SUP00041,Merchant Inc,FURNITURE,Mangalore,Haryana,ACTIVE
+SUP00042,"Sehgal, Sharma and Bedi",FURNITURE,Firozabad,Madhya Pradesh,ACTIVE
+SUP00043,Dar LLC,TRANSPORT,Muzaffarpur,Karnataka,ACTIVE
+SUP00044,Maharaj Inc,TRANSPORT,Hubli–Dharwad,Maharashtra,INACTIVE
+SUP00045,Bhandari LLC,IT_EQUIPMENT,Coimbatore,Delhi,INACTIVE
+SUP00046,Sant-Singh,LAB_EQUIPMENT,Ujjain,Haryana,INACTIVE
+SUP00047,"Tiwari, Dayal and Warrior",FURNITURE,Hosur,Uttar Pradesh,INACTIVE
+SUP00048,Kade-Lall,IT_EQUIPMENT,Meerut,Bihar,ACTIVE
+SUP00049,"Ganesan, Bobal and Mani",STATIONERY,Ghaziabad,Tamil Nadu,ACTIVE
+SUP00050,Venkataraman-Prashad,IT_EQUIPMENT,Guna,West Bengal,ACTIVE
+SUP00051,Patil-Srinivasan,LAB_EQUIPMENT,Imphal,Telangana,ACTIVE
+SUP00052,Issac Inc,TRANSPORT,Agra,Karnataka,INACTIVE
+SUP00053,Oommen and Sons,FURNITURE,Amritsar,Delhi,ACTIVE
+SUP00054,Chhabra-Bali,LAB_EQUIPMENT,Hospet,Delhi,ACTIVE
+SUP00055,"Sachdev, Dara and Basak",FURNITURE,Secunderabad,Bihar,ACTIVE
+SUP00056,Shroff LLC,IT_EQUIPMENT,Satara,Karnataka,ACTIVE
+SUP00057,Mangal-Nagi,IT_EQUIPMENT,Lucknow,Delhi,ACTIVE
+SUP00058,"Rattan, Walla and Murthy",TRANSPORT,Indore,Odisha,ACTIVE
+SUP00059,Choudhury Inc,IT_EQUIPMENT,Bardhaman,Odisha,ACTIVE
+SUP00060,"Narain, Ahuja and Savant",STATIONERY,Dehradun,Uttar Pradesh,ACTIVE
+SUP00061,Khatri LLC,FURNITURE,Rampur,Haryana,ACTIVE
+SUP00062,"Hayer, Sanghvi and Contractor",LAB_EQUIPMENT,Thanjavur,Delhi,ACTIVE
+SUP00063,Manda and Sons,FURNITURE,Nagercoil,Odisha,ACTIVE
+SUP00064,"Butala, Joshi and Pant",LAB_EQUIPMENT,Karaikudi,Punjab,ACTIVE
+SUP00065,Raju-Babu,TRANSPORT,Satara,West Bengal,ACTIVE
+SUP00066,Vasa-Dhar,IT_EQUIPMENT,Tenali,Kerala,ACTIVE
+SUP00067,Bobal Group,FURNITURE,Haldia,Odisha,ACTIVE
+SUP00068,"Edwin, Sandal and Dhar",IT_EQUIPMENT,Anand,Madhya Pradesh,ACTIVE
+SUP00069,"Sidhu, Kumer and Chacko",IT_EQUIPMENT,Shimla,Gujarat,ACTIVE
+SUP00070,Misra Ltd,TRANSPORT,Bokaro,Punjab,ACTIVE
+SUP00071,Grover-Ghosh,IT_EQUIPMENT,Amroha,Haryana,ACTIVE
+SUP00072,"Grewal, Magar and Gandhi",STATIONERY,Indore,Karnataka,ACTIVE
+SUP00073,Chacko-Balasubramanian,IT_EQUIPMENT,Baranagar,Kerala,ACTIVE
+SUP00074,Setty-Tripathi,FURNITURE,Dibrugarh,Gujarat,ACTIVE
+SUP00075,Dhawan-Dhaliwal,FURNITURE,Dibrugarh,Haryana,ACTIVE
+SUP00076,Nigam-Prashad,LAB_EQUIPMENT,Bettiah,Madhya Pradesh,INACTIVE
+SUP00077,Barad-Mani,FURNITURE,Dhule,Rajasthan,ACTIVE
+SUP00078,Chandran-Badal,FURNITURE,Moradabad,Maharashtra,ACTIVE
+SUP00079,Ramanathan Group,IT_EQUIPMENT,Kamarhati,Telangana,ACTIVE
+SUP00080,Zachariah-Choudhury,TRANSPORT,Panihati,Delhi,ACTIVE
+SUP00081,"Bhakta, Saini and Narain",TRANSPORT,Rajpur Sonarpur,Uttar Pradesh,ACTIVE
+SUP00082,Sen Inc,FURNITURE,Satna,Kerala,ACTIVE
+SUP00083,Nath and Sons,STATIONERY,Gandhidham,Karnataka,ACTIVE
+SUP00084,Krishnamurthy-Verma,TRANSPORT,Guwahati,Delhi,ACTIVE
+SUP00085,Ahuja Group,FURNITURE,Kolkata,Telangana,ACTIVE
+SUP00086,Om-Anand,STATIONERY,Bhilwara,Punjab,ACTIVE
+SUP00087,Balan-Rattan,IT_EQUIPMENT,Phusro,Karnataka,ACTIVE
+SUP00088,Gala-Krishnamurthy,STATIONERY,Bathinda,West Bengal,ACTIVE
+SUP00089,Taneja Inc,STATIONERY,Howrah,Punjab,ACTIVE
+SUP00090,"Bajaj, Pingle and Dhingra",FURNITURE,Mangalore,Bihar,ACTIVE
+SUP00091,"Srivastava, Raju and Vaidya",IT_EQUIPMENT,Kochi,Haryana,ACTIVE
+SUP00092,Sabharwal-Misra,FURNITURE,Silchar,Delhi,ACTIVE
+SUP00093,Brahmbhatt-Mane,FURNITURE,Bokaro,Punjab,ACTIVE
+SUP00094,Vasa Inc,TRANSPORT,New Delhi,West Bengal,ACTIVE
+SUP00095,"Sharma, Tak and Sachdeva",TRANSPORT,Fatehpur,Rajasthan,ACTIVE
+SUP00096,Raghavan-Chander,LAB_EQUIPMENT,Nashik,Haryana,INACTIVE
+SUP00097,Khosla Ltd,FURNITURE,Chittoor,West Bengal,ACTIVE
+SUP00098,"Choudhury, Dewan and Panchal",TRANSPORT,Hazaribagh,Gujarat,ACTIVE
+SUP00099,Badami-Jani,STATIONERY,Navi Mumbai,Gujarat,ACTIVE
+SUP00100,"Grewal, Chaudhuri and Iyer",TRANSPORT,Dharmavaram,Uttar Pradesh,INACTIVE
+SUP00101,Choudhury PLC,STATIONERY,Kulti,Bihar,ACTIVE
+SUP00102,Ramaswamy-Mallick,FURNITURE,Bhusawal,Uttar Pradesh,ACTIVE
+SUP00103,Bhagat Inc,TRANSPORT,Raipur,Rajasthan,ACTIVE
+SUP00104,Muni Inc,LAB_EQUIPMENT,Bhalswa Jahangir Pur,Tamil Nadu,ACTIVE
+SUP00105,"Merchant, Behl and Lanka",IT_EQUIPMENT,Dewas,Odisha,ACTIVE
+SUP00106,Nagar-Anand,FURNITURE,Kharagpur,Karnataka,ACTIVE
+SUP00107,"Dar, Vaidya and Wali",STATIONERY,Suryapet,Tamil Nadu,INACTIVE
+SUP00108,"Parmar, Sidhu and Chopra",TRANSPORT,Sangli-Miraj & Kupwad,Punjab,ACTIVE
+SUP00109,Karan Group,STATIONERY,Navi Mumbai,Haryana,ACTIVE
+SUP00110,Kalla-Borah,STATIONERY,Dehri,Kerala,ACTIVE
+SUP00111,"Narula, Sehgal and Toor",TRANSPORT,Dhanbad,Odisha,ACTIVE
+SUP00112,Nadkarni Inc,STATIONERY,Ahmedabad,Rajasthan,ACTIVE
+SUP00113,Sami Inc,IT_EQUIPMENT,Shimla,Tamil Nadu,ACTIVE
+SUP00114,Patla-Loyal,LAB_EQUIPMENT,Tiruppur,Haryana,ACTIVE
+SUP00115,Sood-Ratti,STATIONERY,Ballia,Rajasthan,ACTIVE
+SUP00116,Yadav and Sons,TRANSPORT,Raurkela Industrial Township,Odisha,ACTIVE
+SUP00117,"Bansal, Luthra and Shere",FURNITURE,Mango,West Bengal,ACTIVE
+SUP00118,Bose-Kapadia,TRANSPORT,Kanpur,Odisha,ACTIVE
+SUP00119,"Tandon, Raghavan and Doshi",LAB_EQUIPMENT,Karaikudi,Telangana,ACTIVE
+SUP00120,"Vaidya, Ram and Bali",IT_EQUIPMENT,Dewas,Bihar,ACTIVE
+SUP00121,Loke-Sant,FURNITURE,Bijapur,West Bengal,ACTIVE
+SUP00122,Chand PLC,LAB_EQUIPMENT,Bihar Sharif,Kerala,ACTIVE
+SUP00123,"Srinivas, Krishna and Ramesh",FURNITURE,Anand,Gujarat,ACTIVE
+SUP00124,Varkey-Malhotra,FURNITURE,Chandigarh,Kerala,ACTIVE
+SUP00125,Nigam Ltd,IT_EQUIPMENT,Ambarnath,Madhya Pradesh,ACTIVE
+SUP00126,Sankaran-Bora,FURNITURE,Kolkata,Gujarat,ACTIVE
+SUP00127,Wadhwa LLC,TRANSPORT,Hindupur,Delhi,ACTIVE
+SUP00128,Bandi-Madan,TRANSPORT,Kochi,West Bengal,ACTIVE
+SUP00129,Basak Inc,STATIONERY,Jalgaon,Kerala,ACTIVE
+SUP00130,Parsa PLC,STATIONERY,Saharsa,Rajasthan,INACTIVE
+SUP00131,"Mittal, Morar and Sabharwal",IT_EQUIPMENT,Nashik,Kerala,INACTIVE
+SUP00132,Bhasin and Sons,TRANSPORT,Pune,Haryana,ACTIVE
+SUP00133,Kade-Date,LAB_EQUIPMENT,Bhiwani,Maharashtra,ACTIVE
+SUP00134,Pingle Inc,TRANSPORT,Jhansi,Delhi,ACTIVE
+SUP00135,"Dutt, Radhakrishnan and Pradhan",IT_EQUIPMENT,Visakhapatnam,Odisha,ACTIVE
+SUP00136,Narain Ltd,TRANSPORT,Maheshtala,Odisha,ACTIVE
+SUP00137,Tripathi-Som,IT_EQUIPMENT,Ajmer,West Bengal,ACTIVE
+SUP00138,"Chada, Ram and Om",LAB_EQUIPMENT,Hazaribagh,Delhi,ACTIVE
+SUP00139,Johal-Chatterjee,LAB_EQUIPMENT,Agra,Kerala,ACTIVE
+SUP00140,Tara Group,TRANSPORT,Ahmednagar,Punjab,ACTIVE
+SUP00141,"Khare, Sahni and Chaudry",LAB_EQUIPMENT,Jorhat,Karnataka,ACTIVE
+SUP00142,Pingle-Shankar,STATIONERY,Guntakal,Haryana,ACTIVE
+SUP00143,Dugar Ltd,TRANSPORT,Chinsurah,Delhi,ACTIVE
+SUP00144,"Chander, Sandhu and Mukherjee",STATIONERY,Kolhapur,Delhi,ACTIVE
+SUP00145,Natt-Madan,FURNITURE,Nagercoil,Madhya Pradesh,ACTIVE
+SUP00146,"Venkatesh, Swamy and Devan",LAB_EQUIPMENT,Faridabad,Uttar Pradesh,ACTIVE
+SUP00147,Rana PLC,FURNITURE,New Delhi,Gujarat,ACTIVE
+SUP00148,"Hari, Halder and Divan",LAB_EQUIPMENT,Gandhinagar,Gujarat,ACTIVE
+SUP00149,"Bhardwaj, Prakash and Sachdeva",TRANSPORT,Loni,Madhya Pradesh,ACTIVE
+SUP00150,Shanker LLC,TRANSPORT,Thanjavur,Madhya Pradesh,ACTIVE
+SUP00151,Chad LLC,STATIONERY,Raiganj,Haryana,INACTIVE
+SUP00152,Lad-Gala,IT_EQUIPMENT,Mahbubnagar,Karnataka,ACTIVE
+SUP00153,Oommen-Hari,STATIONERY,Karawal Nagar,Odisha,ACTIVE
+SUP00154,Rao LLC,TRANSPORT,Vadodara,Madhya Pradesh,ACTIVE
+SUP00155,"Sodhi, Wali and Viswanathan",IT_EQUIPMENT,Shahjahanpur,Kerala,INACTIVE
+SUP00156,"Sodhi, Prakash and Bakshi",STATIONERY,Nellore,Uttar Pradesh,ACTIVE
+SUP00157,"Devan, Srinivas and Mukhopadhyay",IT_EQUIPMENT,Bhind,West Bengal,ACTIVE
+SUP00158,Jayaraman-Kuruvilla,LAB_EQUIPMENT,Thrissur,Tamil Nadu,ACTIVE
+SUP00159,Lalla Inc,LAB_EQUIPMENT,Pune,Madhya Pradesh,ACTIVE
+SUP00160,Pant Inc,FURNITURE,Chandigarh,Tamil Nadu,ACTIVE
+SUP00161,Pant PLC,TRANSPORT,Ongole,Kerala,ACTIVE
+SUP00162,"Chand, Gaba and Gaba",LAB_EQUIPMENT,Danapur,Kerala,ACTIVE
+SUP00163,Dasgupta-Vaidya,STATIONERY,Durg,Kerala,ACTIVE
+SUP00164,"Sha, Chacko and Desai",FURNITURE,Bongaigaon,Haryana,ACTIVE
+SUP00165,"Goel, Varughese and Lata",LAB_EQUIPMENT,Kozhikode,Bihar,ACTIVE
+SUP00166,Patla-Chhabra,STATIONERY,Dindigul,Punjab,ACTIVE
+SUP00167,Sachdev-Gill,FURNITURE,Latur,Tamil Nadu,ACTIVE
+SUP00168,"Nanda, Dixit and Sastry",FURNITURE,Amritsar,Rajasthan,ACTIVE
+SUP00169,Sengupta-Sheth,FURNITURE,Khandwa,Kerala,ACTIVE
+SUP00170,Natarajan PLC,FURNITURE,Agartala,Bihar,ACTIVE
+SUP00171,Ray-Bahl,LAB_EQUIPMENT,Chapra,Haryana,ACTIVE
+SUP00172,Dara Inc,LAB_EQUIPMENT,Bellary,Punjab,ACTIVE
+SUP00173,Lad Inc,TRANSPORT,Kottayam,Punjab,ACTIVE
+SUP00174,"Gour, Badal and Baral",FURNITURE,Ichalkaranji,Odisha,ACTIVE
+SUP00175,Biswas-Khalsa,FURNITURE,Alwar,Kerala,ACTIVE
+SUP00176,Mand-Gera,STATIONERY,Nagaon,Karnataka,ACTIVE
+SUP00177,"Sangha, Bhattacharyya and Rajan",LAB_EQUIPMENT,Patiala,Bihar,ACTIVE
+SUP00178,"Kant, De and Oak",TRANSPORT,Bahraich,Odisha,ACTIVE
+SUP00179,Kade-Ratta,LAB_EQUIPMENT,Tiruvottiyur,Haryana,ACTIVE
+SUP00180,Tandon-Hans,LAB_EQUIPMENT,Haldia,Delhi,ACTIVE
+SUP00181,Gaba Inc,STATIONERY,Bathinda,Delhi,ACTIVE
+SUP00182,"Mutti, Singh and Roy",TRANSPORT,Imphal,West Bengal,ACTIVE
+SUP00183,"Choudhury, Savant and Jain",IT_EQUIPMENT,Thanjavur,Gujarat,ACTIVE
+SUP00184,Khanna-Dutta,LAB_EQUIPMENT,Raichur,Bihar,ACTIVE
+SUP00185,"Mall, Pandya and Rege",TRANSPORT,Visakhapatnam,Madhya Pradesh,ACTIVE
+SUP00186,"Agarwal, Taneja and Radhakrishnan",IT_EQUIPMENT,Amravati,Karnataka,ACTIVE
+SUP00187,Rau and Sons,STATIONERY,Jalandhar,Rajasthan,ACTIVE
+SUP00188,Cheema LLC,STATIONERY,Khammam,Uttar Pradesh,ACTIVE
+SUP00189,"Bir, Viswanathan and Shankar",IT_EQUIPMENT,Dehradun,Rajasthan,ACTIVE
+SUP00190,Kanda-Vasa,STATIONERY,Chandigarh,Delhi,ACTIVE
+SUP00191,"Din, Narasimhan and Baral",IT_EQUIPMENT,Madurai,Bihar,INACTIVE
+SUP00192,"Karan, Chaudry and Subramaniam",FURNITURE,Bahraich,Maharashtra,INACTIVE
+SUP00193,Cheema Inc,STATIONERY,Kalyan-Dombivli,Uttar Pradesh,ACTIVE
+SUP00194,"Nagy, Patla and Prasad",FURNITURE,Patiala,West Bengal,ACTIVE
+SUP00195,Rajan-Pradhan,STATIONERY,Gurgaon,Madhya Pradesh,ACTIVE
+SUP00196,Johal Ltd,STATIONERY,Ramagundam,West Bengal,ACTIVE
+SUP00197,Pillai Group,STATIONERY,Patna,Gujarat,ACTIVE
+SUP00198,Karan-Kapoor,FURNITURE,Bhind,Gujarat,ACTIVE
+SUP00199,Jhaveri-Mahajan,TRANSPORT,Raipur,Odisha,ACTIVE
+SUP00200,Vala Group,STATIONERY,Bangalore,Uttar Pradesh,ACTIVE
+SUP00201,Jani Group,FURNITURE,Chinsurah,Delhi,ACTIVE
+SUP00202,"Dhaliwal, Amble and Hayre",STATIONERY,Kozhikode,Tamil Nadu,ACTIVE
+SUP00203,Krish and Sons,TRANSPORT,Sultan Pur Majra,Punjab,ACTIVE
+SUP00204,Thaman Group,IT_EQUIPMENT,Kollam,Maharashtra,ACTIVE
+SUP00205,Chanda-Bahri,STATIONERY,Medininagar,Gujarat,ACTIVE
+SUP00206,Ray LLC,FURNITURE,Jorhat,Karnataka,ACTIVE
+SUP00207,Lall-Wali,TRANSPORT,Hosur,Maharashtra,ACTIVE
+SUP00208,"Kumer, Chana and Palan",STATIONERY,Amroha,Delhi,ACTIVE
+SUP00209,"More, Comar and Ratta",FURNITURE,Jammu,Delhi,ACTIVE
+SUP00210,Yogi-Subramanian,IT_EQUIPMENT,Latur,Gujarat,ACTIVE
+SUP00211,Suri Group,FURNITURE,Sagar,Delhi,ACTIVE
+SUP00212,Goswami-Shenoy,LAB_EQUIPMENT,Jamshedpur,Maharashtra,ACTIVE
+SUP00213,"Dhar, Bhasin and Dass",TRANSPORT,Shahjahanpur,Karnataka,ACTIVE
+SUP00214,Sharma LLC,FURNITURE,Muzaffarpur,Tamil Nadu,ACTIVE
+SUP00215,Rastogi LLC,STATIONERY,Chandrapur,Telangana,ACTIVE
+SUP00216,"Bassi, Prabhu and Sen",TRANSPORT,Rajpur Sonarpur,Rajasthan,ACTIVE
+SUP00217,Walla LLC,IT_EQUIPMENT,Guwahati,Telangana,ACTIVE
+SUP00218,"Mukherjee, Ganguly and Cherian",FURNITURE,Hazaribagh,Maharashtra,ACTIVE
+SUP00219,Mandal-Master,IT_EQUIPMENT,Hindupur,Telangana,ACTIVE
+SUP00220,Sandal-Bhavsar,LAB_EQUIPMENT,Berhampore,Delhi,ACTIVE
+SUP00221,Garde Ltd,TRANSPORT,Jaunpur,West Bengal,ACTIVE
+SUP00222,"Jani, Rattan and Yadav",LAB_EQUIPMENT,Ambarnath,Karnataka,ACTIVE
+SUP00223,Sengupta LLC,STATIONERY,Dewas,West Bengal,ACTIVE
+SUP00224,"Lal, Mishra and Dasgupta",STATIONERY,Ajmer,Odisha,ACTIVE
+SUP00225,Morar PLC,STATIONERY,Dindigul,Uttar Pradesh,ACTIVE
+SUP00226,"Bath, Majumdar and Savant",TRANSPORT,Varanasi,Punjab,ACTIVE
+SUP00227,Lanka-Goswami,STATIONERY,Junagadh,Tamil Nadu,ACTIVE
+SUP00228,Narang PLC,FURNITURE,Orai,Kerala,ACTIVE
+SUP00229,Shetty-Sankar,IT_EQUIPMENT,Vadodara,Rajasthan,ACTIVE
+SUP00230,"Sahota, Rastogi and Dubey",TRANSPORT,Eluru,Bihar,ACTIVE
+SUP00231,Sarkar-Gola,TRANSPORT,Indore,Uttar Pradesh,ACTIVE
+SUP00232,"Nath, Parekh and Bhasin",IT_EQUIPMENT,Tezpur,Maharashtra,ACTIVE
+SUP00233,Deshpande PLC,LAB_EQUIPMENT,Noida,Odisha,ACTIVE
+SUP00234,"Ghosh, Kuruvilla and Mutti",IT_EQUIPMENT,Bhavnagar,Maharashtra,ACTIVE
+SUP00235,Wali Ltd,TRANSPORT,Eluru,Haryana,ACTIVE
+SUP00236,Morar Inc,FURNITURE,Jehanabad,Bihar,ACTIVE
+SUP00237,Tripathi-Radhakrishnan,LAB_EQUIPMENT,Khammam,Karnataka,ACTIVE
+SUP00238,"Viswanathan, Chand and Choudhury",LAB_EQUIPMENT,Mira-Bhayandar,Uttar Pradesh,ACTIVE
+SUP00239,Devan Group,STATIONERY,Visakhapatnam,Karnataka,ACTIVE
+SUP00240,Ravel-Tara,FURNITURE,Khammam,West Bengal,ACTIVE
+SUP00241,Grover Ltd,IT_EQUIPMENT,Ambattur,Rajasthan,INACTIVE
+SUP00242,Nath Ltd,FURNITURE,Phusro,West Bengal,ACTIVE
+SUP00243,Wason-Pant,IT_EQUIPMENT,Aurangabad,Bihar,ACTIVE
+SUP00244,Bal-Dayal,LAB_EQUIPMENT,Kavali,Delhi,ACTIVE
+SUP00245,"Sehgal, Date and Bava",STATIONERY,Mau,Madhya Pradesh,ACTIVE
+SUP00246,Doshi and Sons,FURNITURE,Sangli-Miraj & Kupwad,Rajasthan,ACTIVE
+SUP00247,Kalita and Sons,FURNITURE,Ajmer,Odisha,ACTIVE
+SUP00248,"Char, Srinivasan and Iyengar",TRANSPORT,Bhilai,Karnataka,ACTIVE
+SUP00249,"Sachdev, Gera and Rajagopal",TRANSPORT,Visakhapatnam,Gujarat,ACTIVE
+SUP00250,"Bhatia, Patel and Chacko",LAB_EQUIPMENT,Singrauli,Madhya Pradesh,ACTIVE
+SUP00251,Sandal-Saraf,LAB_EQUIPMENT,Guna,Haryana,ACTIVE
+SUP00252,Saha-Gole,STATIONERY,Khora ,Punjab,ACTIVE
+SUP00253,Chana and Sons,IT_EQUIPMENT,Guna,Punjab,ACTIVE
+SUP00254,"Bajwa, Pandya and Dar",LAB_EQUIPMENT,Sirsa,Tamil Nadu,ACTIVE
+SUP00255,"Memon, Pandya and Chahal",TRANSPORT,Morena,Maharashtra,ACTIVE
+SUP00256,Gole-Tailor,LAB_EQUIPMENT,Noida,Tamil Nadu,ACTIVE
+SUP00257,Ramanathan and Sons,LAB_EQUIPMENT,Bathinda,Karnataka,ACTIVE
+SUP00258,Sidhu-Devi,STATIONERY,Tiruppur,Gujarat,ACTIVE
+SUP00259,"Khatri, Pillay and Mammen",STATIONERY,Ambala,Bihar,ACTIVE
+SUP00260,Lalla LLC,LAB_EQUIPMENT,Pudukkottai,Punjab,ACTIVE
+SUP00261,Choudhry-Gole,IT_EQUIPMENT,Udaipur,Delhi,ACTIVE
+SUP00262,"Hayre, Mody and Boase",TRANSPORT,Bokaro,Delhi,ACTIVE
+SUP00263,Muni-Rege,LAB_EQUIPMENT,Muzaffarpur,West Bengal,ACTIVE
+SUP00264,Puri-Agrawal,LAB_EQUIPMENT,Jaunpur,Bihar,ACTIVE
+SUP00265,Jani PLC,FURNITURE,Aurangabad,Uttar Pradesh,ACTIVE
+SUP00266,Choudhry and Sons,FURNITURE,Satna,Telangana,ACTIVE
+SUP00267,Bail and Sons,FURNITURE,Ambattur,Uttar Pradesh,ACTIVE
+SUP00268,Oak-Thakkar,STATIONERY,Karimnagar,Punjab,ACTIVE
+SUP00269,Vasa-Ahuja,TRANSPORT,Morena,West Bengal,INACTIVE
+SUP00270,"Chaudhary, Sarma and Hari",LAB_EQUIPMENT,Amritsar,Punjab,ACTIVE
+SUP00271,"Gill, Jha and Chawla",TRANSPORT,Aurangabad,Karnataka,ACTIVE
+SUP00272,Dixit-Mukhopadhyay,TRANSPORT,Nizamabad,Punjab,ACTIVE
+SUP00273,Balasubramanian Ltd,FURNITURE,Bhilwara,Maharashtra,ACTIVE
+SUP00274,Mane Group,TRANSPORT,Durgapur,Odisha,ACTIVE
+SUP00275,"Panchal, Sandhu and Bhargava",TRANSPORT,Guwahati,Madhya Pradesh,ACTIVE
+SUP00276,"Raval, Jha and Natt",IT_EQUIPMENT,Proddatur,Telangana,ACTIVE
+SUP00277,"Dayal, Barad and Deep",FURNITURE,Fatehpur,Madhya Pradesh,ACTIVE
+SUP00278,"Shan, Nanda and Shukla",IT_EQUIPMENT,Bhiwandi,Maharashtra,ACTIVE
+SUP00279,Sathe LLC,FURNITURE,Etawah,Tamil Nadu,INACTIVE
+SUP00280,"Bora, Mani and Jaggi",LAB_EQUIPMENT,Bally,Rajasthan,ACTIVE
+SUP00281,"Chokshi, Ahluwalia and Chaudhari",TRANSPORT,Gandhidham,Gujarat,ACTIVE
+SUP00282,"Bora, Ravi and Natarajan",TRANSPORT,Gwalior,Maharashtra,ACTIVE
+SUP00283,Dua-Dey,TRANSPORT,Mysore,Gujarat,ACTIVE
+SUP00284,Borah Group,TRANSPORT,Proddatur,Rajasthan,INACTIVE
+SUP00285,Wali Inc,IT_EQUIPMENT,Mathura,Maharashtra,ACTIVE
+SUP00286,"Sachdeva, Bali and Rastogi",LAB_EQUIPMENT,Nagercoil,Uttar Pradesh,ACTIVE
+SUP00287,Char PLC,LAB_EQUIPMENT,Junagadh,Gujarat,ACTIVE
+SUP00288,Tara Inc,LAB_EQUIPMENT,Chandigarh,Tamil Nadu,ACTIVE
+SUP00289,"Sekhon, Sachdeva and Soman",FURNITURE,Hapur,Tamil Nadu,ACTIVE
+SUP00290,Oak-Manne,LAB_EQUIPMENT,Ongole,Karnataka,INACTIVE
+SUP00291,Hayer and Sons,STATIONERY,Durg,West Bengal,ACTIVE
+SUP00292,"Sastry, Thakkar and Ganesan",FURNITURE,Kakinada,Maharashtra,ACTIVE
+SUP00293,Badami Group,STATIONERY,Kanpur,Tamil Nadu,ACTIVE
+SUP00294,"Kaul, Gera and Suri",FURNITURE,Tumkur,Gujarat,INACTIVE
+SUP00295,Subramanian and Sons,LAB_EQUIPMENT,Dehri,Bihar,ACTIVE
+SUP00296,Sodhi Inc,LAB_EQUIPMENT,Jamalpur,Gujarat,ACTIVE
+SUP00297,Doshi Ltd,STATIONERY,Allahabad,Odisha,ACTIVE
+SUP00298,Sen-Andra,FURNITURE,Naihati,Madhya Pradesh,ACTIVE
+SUP00299,"Varkey, Devan and Johal",FURNITURE,Jorhat,Gujarat,ACTIVE
+SUP00300,Khatri-Kapur,TRANSPORT,Aizawl,Karnataka,ACTIVE
+SUP00301,Agarwal-Shukla,LAB_EQUIPMENT,Shivpuri,Madhya Pradesh,ACTIVE
+SUP00302,Gour Ltd,IT_EQUIPMENT,Kota,Rajasthan,ACTIVE
+SUP00303,Ahuja Group,IT_EQUIPMENT,Machilipatnam,Odisha,ACTIVE
+SUP00304,"Pradhan, Kala and Manda",FURNITURE,Bhiwani,Gujarat,ACTIVE
+SUP00305,Goswami-Dixit,FURNITURE,Thanjavur,Rajasthan,ACTIVE
+SUP00306,"Verma, Kaur and Saran",STATIONERY,Nanded,Madhya Pradesh,ACTIVE
+SUP00307,Mangal PLC,TRANSPORT,Erode,Telangana,INACTIVE
+SUP00308,Vohra PLC,FURNITURE,Ajmer,Odisha,ACTIVE
+SUP00309,"Misra, Madan and Prasad",LAB_EQUIPMENT,Khandwa,Punjab,ACTIVE
+SUP00310,Kothari PLC,FURNITURE,Vijayanagaram,Rajasthan,ACTIVE
+SUP00311,Tak and Sons,TRANSPORT,Suryapet,Gujarat,INACTIVE
+SUP00312,"Grover, Iyengar and Grewal",STATIONERY,Jaunpur,Bihar,ACTIVE
+SUP00313,Sen LLC,FURNITURE,Maheshtala,Tamil Nadu,ACTIVE
+SUP00314,Walla-Sharma,FURNITURE,Bareilly,Odisha,ACTIVE
+SUP00315,Grover-Sarkar,TRANSPORT,Pimpri-Chinchwad,West Bengal,ACTIVE
+SUP00316,"Sur, Rana and Sarkar",IT_EQUIPMENT,Madhyamgram,Madhya Pradesh,ACTIVE
+SUP00317,Kunda Inc,STATIONERY,Kozhikode,Karnataka,ACTIVE
+SUP00318,Banik Ltd,LAB_EQUIPMENT,Sultan Pur Majra,Delhi,ACTIVE
+SUP00319,"Walla, Varty and Solanki",LAB_EQUIPMENT,Jamshedpur,West Bengal,ACTIVE
+SUP00320,Chokshi PLC,IT_EQUIPMENT,Bhopal,Maharashtra,ACTIVE
+SUP00321,"Karan, Menon and Bains",LAB_EQUIPMENT,Kulti,Odisha,ACTIVE
+SUP00322,"Vyas, Hora and Mody",IT_EQUIPMENT,Tiruchirappalli,Gujarat,ACTIVE
+SUP00323,Pall Inc,IT_EQUIPMENT,Gorakhpur,Bihar,ACTIVE
+SUP00324,Kapoor LLC,FURNITURE,Raichur,Telangana,ACTIVE
+SUP00325,Oza-Bhat,LAB_EQUIPMENT,Katni,Karnataka,ACTIVE
+SUP00326,"Deshpande, Prakash and Brar",IT_EQUIPMENT,Aligarh,Madhya Pradesh,ACTIVE
+SUP00327,Ghosh-Chana,STATIONERY,Hazaribagh,Uttar Pradesh,INACTIVE
+SUP00328,Kohli Ltd,IT_EQUIPMENT,Vijayawada,Madhya Pradesh,ACTIVE
+SUP00329,Ratti-Bath,STATIONERY,Ambattur,Odisha,INACTIVE
+SUP00330,Chaudhary-Andra,FURNITURE,Madurai,Karnataka,ACTIVE
+SUP00331,"Gour, Chaudhry and Varty",IT_EQUIPMENT,Ramgarh,Maharashtra,ACTIVE
+SUP00332,Narang-Khatri,IT_EQUIPMENT,Jalgaon,Kerala,ACTIVE
+SUP00333,Ghose-Lad,LAB_EQUIPMENT,Ramagundam,Telangana,ACTIVE
+SUP00334,"Lanka, Raval and Oak",STATIONERY,Unnao,Rajasthan,ACTIVE
+SUP00335,Grover Inc,FURNITURE,Dewas,Madhya Pradesh,ACTIVE
+SUP00336,Swaminathan-Jha,STATIONERY,Khora ,Delhi,INACTIVE
+SUP00337,Jha PLC,IT_EQUIPMENT,Raiganj,Kerala,ACTIVE
+SUP00338,Varma and Sons,FURNITURE,Chennai,Punjab,ACTIVE
+SUP00339,Keer-Chaudhari,TRANSPORT,Aurangabad,Gujarat,ACTIVE
+SUP00340,"Dash, Seshadri and Sama",LAB_EQUIPMENT,Anantapuram,Bihar,ACTIVE
+SUP00341,Borde LLC,TRANSPORT,Bhubaneswar,Gujarat,ACTIVE
+SUP00342,"Kadakia, Bora and Modi",IT_EQUIPMENT,Vasai-Virar,West Bengal,ACTIVE
+SUP00343,Sengupta Ltd,IT_EQUIPMENT,Bhilwara,Punjab,ACTIVE
+SUP00344,Agate-Mahajan,TRANSPORT,Tiruppur,Punjab,ACTIVE
+SUP00345,"Kala, D’Alia and Nagar",LAB_EQUIPMENT,Sri Ganganagar,Delhi,ACTIVE
+SUP00346,Menon-Shanker,TRANSPORT,Ajmer,Telangana,ACTIVE
+SUP00347,Guha-Bora,STATIONERY,Kakinada,Madhya Pradesh,ACTIVE
+SUP00348,"Sani, Dhawan and Sharma",FURNITURE,Vellore,West Bengal,ACTIVE
+SUP00349,"Sridhar, Wason and Sagar",LAB_EQUIPMENT,Varanasi,Telangana,INACTIVE
+SUP00350,Upadhyay-Subramanian,LAB_EQUIPMENT,Bangalore,Karnataka,ACTIVE
+SUP00351,Bobal-Dara,STATIONERY,Jammu,Tamil Nadu,ACTIVE
+SUP00352,Doctor and Sons,IT_EQUIPMENT,Danapur,Gujarat,ACTIVE
+SUP00353,Bose-Setty,TRANSPORT,Surat,Punjab,ACTIVE
+SUP00354,Sidhu-Taneja,LAB_EQUIPMENT,Mathura,West Bengal,ACTIVE
+SUP00355,Sethi-Krishnan,LAB_EQUIPMENT,Varanasi,Delhi,ACTIVE
+SUP00356,Mody Group,LAB_EQUIPMENT,Bhatpara,Uttar Pradesh,ACTIVE
+SUP00357,"Shah, Solanki and Acharya",FURNITURE,Bathinda,Delhi,ACTIVE
+SUP00358,Parekh-Bhatnagar,FURNITURE,Anantapuram,Telangana,ACTIVE
+SUP00359,Sastry-Buch,FURNITURE,Dindigul,Tamil Nadu,INACTIVE
+SUP00360,"Kaur, Narayan and Contractor",IT_EQUIPMENT,Faridabad,Odisha,ACTIVE
+SUP00361,Dhar Ltd,STATIONERY,Saharanpur,Gujarat,ACTIVE
+SUP00362,Raman and Sons,FURNITURE,Rajahmundry,Rajasthan,ACTIVE
+SUP00363,Bera LLC,STATIONERY,Saharanpur,Delhi,ACTIVE
+SUP00364,"Munshi, Kibe and Madan",IT_EQUIPMENT,Nagercoil,Haryana,ACTIVE
+SUP00365,Walla PLC,LAB_EQUIPMENT,Muzaffarpur,Maharashtra,ACTIVE
+SUP00366,Nigam Inc,STATIONERY,Bhind,Gujarat,ACTIVE
+SUP00367,Prasad and Sons,LAB_EQUIPMENT,Tinsukia,Haryana,ACTIVE
+SUP00368,Khosla-Natt,LAB_EQUIPMENT,Hajipur,Delhi,ACTIVE
+SUP00369,Kapadia-Ratti,TRANSPORT,Jalgaon,West Bengal,ACTIVE
+SUP00370,Bora and Sons,TRANSPORT,Vadodara,Delhi,ACTIVE
+SUP00371,Mani Ltd,LAB_EQUIPMENT,Jalandhar,Maharashtra,ACTIVE
+SUP00372,"Garde, Luthra and Tailor",FURNITURE,Bhiwandi,Karnataka,ACTIVE
+SUP00373,"Yogi, Gupta and Tandon",TRANSPORT,Guntakal,West Bengal,ACTIVE
+SUP00374,"Rau, Chanda and Karnik",TRANSPORT,Sambalpur,Haryana,ACTIVE
+SUP00375,Golla LLC,TRANSPORT,Mangalore,Haryana,INACTIVE
+SUP00376,Panchal Group,TRANSPORT,Ulhasnagar,Haryana,ACTIVE
+SUP00377,Jani-Raj,TRANSPORT,Mumbai,Rajasthan,INACTIVE
+SUP00378,Chadha-Gaba,IT_EQUIPMENT,Vijayawada,Karnataka,ACTIVE
+SUP00379,Parmer Ltd,STATIONERY,Silchar,Punjab,ACTIVE
+SUP00380,Joshi-Verma,LAB_EQUIPMENT,Gaya,Delhi,ACTIVE
+SUP00381,"Mitra, Kashyap and Banik",FURNITURE,Karnal,Bihar,ACTIVE
+SUP00382,Ganesan-Khalsa,STATIONERY,Tiruvottiyur,Uttar Pradesh,ACTIVE
+SUP00383,Pingle-Nanda,TRANSPORT,Cuttack,Punjab,ACTIVE
+SUP00384,"Sen, Radhakrishnan and Sanghvi",LAB_EQUIPMENT,Sikar,Delhi,ACTIVE
+SUP00385,Sandhu Ltd,TRANSPORT,Madurai,Bihar,ACTIVE
+SUP00386,Gola-Tripathi,LAB_EQUIPMENT,Bhilai,Madhya Pradesh,ACTIVE
+SUP00387,Murthy-Vora,STATIONERY,Allahabad,Delhi,ACTIVE
+SUP00388,Gandhi-Kakar,FURNITURE,Guna,Delhi,ACTIVE
+SUP00389,Sangha-Mitra,TRANSPORT,Noida,Delhi,ACTIVE
+SUP00390,Malhotra LLC,LAB_EQUIPMENT,Udaipur,Telangana,ACTIVE
+SUP00391,Uppal-Reddy,IT_EQUIPMENT,Bellary,West Bengal,ACTIVE
+SUP00392,"Comar, Jhaveri and Arora",TRANSPORT,Alappuzha,Madhya Pradesh,ACTIVE
+SUP00393,Loke-Pau,STATIONERY,Eluru,Bihar,ACTIVE
+SUP00394,Loke-Barman,STATIONERY,Deoghar,Punjab,INACTIVE
+SUP00395,Salvi LLC,FURNITURE,Hyderabad,Delhi,ACTIVE
+SUP00396,Keer and Sons,TRANSPORT,Cuttack,Odisha,ACTIVE
+SUP00397,"Rama, Pandit and Kunda",LAB_EQUIPMENT,Faridabad,Delhi,INACTIVE
+SUP00398,Rege-Khare,TRANSPORT,Saharanpur,Rajasthan,ACTIVE
+SUP00399,Shere LLC,LAB_EQUIPMENT,Asansol,Tamil Nadu,ACTIVE
+SUP00400,Brar-Talwar,TRANSPORT,Ulhasnagar,Odisha,ACTIVE

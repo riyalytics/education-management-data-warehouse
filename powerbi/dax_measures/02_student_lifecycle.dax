@@ -1,0 +1,37 @@
+// =====================================================================
+// Dashboard 2 — Student Lifecycle
+// Source tables: FACT_ADMISSIONS, FACT_ENROLMENT, DIM_STUDENT, KPI_*
+// =====================================================================
+
+Total Applications =
+SUM ( FACT_ADMISSIONS[application_count] )
+
+Approved Admissions =
+SUM ( FACT_ADMISSIONS[admitted_count] )
+
+Admission Conversion Rate % =
+DIVIDE ( [Approved Admissions], [Total Applications] )
+
+Total Enrolments =
+SUM ( FACT_ENROLMENT[enrolment_count] )
+
+Active Enrolments at Census =
+SUM ( FACT_ENROLMENT[active_enrolment_count] )
+
+Retention Rate % =
+AVERAGE ( KPI_STUDENT_LIFECYCLE[retention_rate_pct] )
+
+Dropout Rate % =
+DIVIDE (
+    SUM ( FACT_ENROLMENT[dropout_count] ),
+    [Total Enrolments]
+)
+
+Funnel Stage Count =
+CALCULATE (
+    COUNTROWS ( FACT_ADMISSIONS ),
+    USERELATIONSHIP ( FACT_ADMISSIONS[applied_date_sk], DIM_DATE[date_sk] )
+)
+
+Applications per Campaign =
+DIVIDE ( [Total Applications], DISTINCTCOUNT ( DIM_CAMPAIGN[campaign_id] ) )

@@ -1,0 +1,101 @@
+institution_id,institution_name,institution_type,state,city,established_year,affiliation,is_active
+INST0001,Nagpur College,COLLEGE,Gujarat,Nagpur,2013,Nagpur University,True
+INST0002,Sambalpur Public School,SCHOOL,Rajasthan,Sambalpur,1968,Rajasthan Board,True
+INST0003,Kolhapur University,UNIVERSITY,Delhi,Kolhapur,2004,Kolhapur University,True
+INST0004,Bongaigaon College,COLLEGE,Punjab,Bongaigaon,1981,Bongaigaon University,True
+INST0005,Gudivada Public School,SCHOOL,Karnataka,Gudivada,1956,Karnataka Board,True
+INST0006,Patna University,UNIVERSITY,Karnataka,Patna,1981,Patna University,True
+INST0007,Tiruchirappalli College,COLLEGE,Madhya Pradesh,Tiruchirappalli,1971,Tiruchirappalli University,True
+INST0008,Muzaffarpur College,COLLEGE,Kerala,Muzaffarpur,1962,Muzaffarpur University,True
+INST0009,Kishanganj Public School,SCHOOL,Maharashtra,Kishanganj,2003,Maharashtra Board,True
+INST0010,Bongaigaon Public School,SCHOOL,Uttar Pradesh,Bongaigaon,1980,Uttar Pradesh Board,True
+INST0011,Muzaffarnagar Public School,SCHOOL,Tamil Nadu,Muzaffarnagar,1990,Tamil Nadu Board,True
+INST0012,Giridih University,UNIVERSITY,Uttar Pradesh,Giridih,1955,Giridih University,True
+INST0013,Chennai College,COLLEGE,Punjab,Chennai,1952,Chennai University,True
+INST0014,Bhusawal College,COLLEGE,Tamil Nadu,Bhusawal,1973,Bhusawal University,True
+INST0015,Alwar Public School,SCHOOL,Madhya Pradesh,Alwar,1957,Madhya Pradesh Board,True
+INST0016,Thrissur Public School,SCHOOL,Punjab,Thrissur,1961,Punjab Board,True
+INST0017,Kota College,COLLEGE,Odisha,Kota,1990,Kota University,True
+INST0018,Nadiad Public School,SCHOOL,Uttar Pradesh,Nadiad,1991,Uttar Pradesh Board,False
+INST0019,Secunderabad College,COLLEGE,Tamil Nadu,Secunderabad,2017,Secunderabad University,True
+INST0020,Mahbubnagar College,COLLEGE,West Bengal,Mahbubnagar,2004,Mahbubnagar University,True
+INST0021,Varanasi College,COLLEGE,Telangana,Varanasi,1984,Varanasi University,True
+INST0022,Jorhat Public School,SCHOOL,Rajasthan,Jorhat,2015,Rajasthan Board,True
+INST0023,Burhanpur University,UNIVERSITY,Kerala,Burhanpur,1983,Burhanpur University,True
+INST0024,Suryapet University,UNIVERSITY,Odisha,Suryapet,1973,Suryapet University,True
+INST0025,Tadipatri College,COLLEGE,Haryana,Tadipatri,1980,Tadipatri University,False
+INST0026,Gangtok Public School,SCHOOL,Gujarat,Gangtok,2007,Gujarat Board,True
+INST0027,Coimbatore Public School,SCHOOL,Kerala,Coimbatore,1959,Kerala Board,True
+INST0028,Ambattur Public School,SCHOOL,Telangana,Ambattur,1957,Telangana Board,True
+INST0029,Vijayawada Public School,SCHOOL,Karnataka,Vijayawada,1969,Karnataka Board,True
+INST0030,Salem College,COLLEGE,Madhya Pradesh,Salem,2000,Salem University,True
+INST0031,Alwar College,COLLEGE,Telangana,Alwar,1957,Alwar University,True
+INST0032,Bharatpur University,UNIVERSITY,Odisha,Bharatpur,1966,Bharatpur University,False
+INST0033,Uluberia Public School,SCHOOL,Tamil Nadu,Uluberia,1988,Tamil Nadu Board,True
+INST0034,Bhagalpur Public School,SCHOOL,Telangana,Bhagalpur,2008,Telangana Board,True
+INST0035,Madurai Public School,SCHOOL,Odisha,Madurai,1972,Odisha Board,True
+INST0036,Deoghar Public School,SCHOOL,Uttar Pradesh,Deoghar,1970,Uttar Pradesh Board,True
+INST0037,Ujjain Public School,SCHOOL,Bihar,Ujjain,1967,Bihar Board,True
+INST0038,Nadiad Public School,SCHOOL,Tamil Nadu,Nadiad,1961,Tamil Nadu Board,False
+INST0039,Proddatur Public School,SCHOOL,Telangana,Proddatur,1980,Telangana Board,True
+INST0040,Anantapur College,COLLEGE,Tamil Nadu,Anantapur,2012,Anantapur University,True
+INST0041,Berhampur Public School,SCHOOL,Haryana,Berhampur,2012,Haryana Board,True
+INST0042,Satna College,COLLEGE,Karnataka,Satna,1986,Satna University,True
+INST0043,Agartala College,COLLEGE,Maharashtra,Agartala,2004,Agartala University,True
+INST0044,Rajpur Sonarpur Public School,SCHOOL,Rajasthan,Rajpur Sonarpur,1976,Rajasthan Board,True
+INST0045,Rajpur Sonarpur College,COLLEGE,Punjab,Rajpur Sonarpur,2002,Rajpur Sonarpur University,True
+INST0046,Tenali College,COLLEGE,Maharashtra,Tenali,2015,Tenali University,True
+INST0047,Asansol Public School,SCHOOL,Maharashtra,Asansol,1958,Maharashtra Board,True
+INST0048,Kolhapur Public School,SCHOOL,Bihar,Kolhapur,1960,Bihar Board,True
+INST0049,Kishanganj College,COLLEGE,Gujarat,Kishanganj,1991,Kishanganj University,True
+INST0050,Bhimavaram Public School,SCHOOL,Maharashtra,Bhimavaram,1963,Maharashtra Board,True
+INST0051,Ballia Public School,SCHOOL,Odisha,Ballia,2004,Odisha Board,True
+INST0052,Mirzapur Public School,SCHOOL,West Bengal,Mirzapur,1985,West Bengal Board,True
+INST0053,Durgapur College,COLLEGE,Odisha,Durgapur,1950,Durgapur University,True
+INST0054,Mysore College,COLLEGE,Telangana,Mysore,1959,Mysore University,True
+INST0055,Bhubaneswar College,COLLEGE,Odisha,Bhubaneswar,1958,Bhubaneswar University,True
+INST0056,Kozhikode College,COLLEGE,Bihar,Kozhikode,1998,Kozhikode University,True
+INST0057,Kavali Public School,SCHOOL,Rajasthan,Kavali,1963,Rajasthan Board,True
+INST0058,Kharagpur College,COLLEGE,Maharashtra,Kharagpur,2000,Kharagpur University,True
+INST0059,Kavali Public School,SCHOOL,Haryana,Kavali,1959,Haryana Board,True
+INST0060,Dehri Public School,SCHOOL,Kerala,Dehri,2014,Kerala Board,True
+INST0061,Begusarai College,COLLEGE,Odisha,Begusarai,1971,Begusarai University,True
+INST0062,Raipur Public School,SCHOOL,West Bengal,Raipur,1996,West Bengal Board,True
+INST0063,Mau College,COLLEGE,West Bengal,Mau,1970,Mau University,True
+INST0064,Durg College,COLLEGE,West Bengal,Durg,1951,Durg University,True
+INST0065,Sangli-Miraj & Kupwad College,COLLEGE,Tamil Nadu,Sangli-Miraj & Kupwad,1994,Sangli-Miraj & Kupwad University,True
+INST0066,Delhi College,COLLEGE,Madhya Pradesh,Delhi,1959,Delhi University,True
+INST0067,Orai College,COLLEGE,Maharashtra,Orai,2017,Orai University,True
+INST0068,Guna Public School,SCHOOL,Tamil Nadu,Guna,2015,Tamil Nadu Board,True
+INST0069,Bihar Sharif Public School,SCHOOL,Rajasthan,Bihar Sharif,1982,Rajasthan Board,True
+INST0070,Jamnagar Public School,SCHOOL,Haryana,Jamnagar,1951,Haryana Board,True
+INST0071,Nanded Public School,SCHOOL,Telangana,Nanded,2008,Telangana Board,True
+INST0072,Khora  Public School,SCHOOL,Rajasthan,Khora ,1966,Rajasthan Board,True
+INST0073,Unnao University,UNIVERSITY,Punjab,Unnao,1992,Unnao University,True
+INST0074,Gorakhpur Public School,SCHOOL,Punjab,Gorakhpur,1992,Punjab Board,True
+INST0075,Aizawl Public School,SCHOOL,Karnataka,Aizawl,1976,Karnataka Board,True
+INST0076,Howrah Public School,SCHOOL,Karnataka,Howrah,1995,Karnataka Board,True
+INST0077,Tezpur Public School,SCHOOL,Telangana,Tezpur,1981,Telangana Board,True
+INST0078,Guwahati College,COLLEGE,Telangana,Guwahati,1966,Guwahati University,True
+INST0079,Coimbatore College,COLLEGE,Haryana,Coimbatore,2007,Coimbatore University,True
+INST0080,Warangal College,COLLEGE,Bihar,Warangal,1954,Warangal University,True
+INST0081,Jamalpur College,COLLEGE,Gujarat,Jamalpur,1960,Jamalpur University,True
+INST0082,Bilaspur Public School,SCHOOL,Telangana,Bilaspur,1971,Telangana Board,True
+INST0083,Rajpur Sonarpur College,COLLEGE,Bihar,Rajpur Sonarpur,2014,Rajpur Sonarpur University,True
+INST0084,Bijapur Public School,SCHOOL,Tamil Nadu,Bijapur,1969,Tamil Nadu Board,True
+INST0085,Dindigul Public School,SCHOOL,Rajasthan,Dindigul,1958,Rajasthan Board,False
+INST0086,Hazaribagh Public School,SCHOOL,Madhya Pradesh,Hazaribagh,1953,Madhya Pradesh Board,True
+INST0087,Jamshedpur College,COLLEGE,Haryana,Jamshedpur,1953,Jamshedpur University,True
+INST0088,Kamarhati Public School,SCHOOL,West Bengal,Kamarhati,1997,West Bengal Board,True
+INST0089,Sonipat Public School,SCHOOL,Haryana,Sonipat,1972,Haryana Board,True
+INST0090,Giridih Public School,SCHOOL,Punjab,Giridih,2011,Punjab Board,True
+INST0091,Giridih Public School,SCHOOL,Kerala,Giridih,1953,Kerala Board,True
+INST0092,Chennai College,COLLEGE,Bihar,Chennai,1966,Chennai University,True
+INST0093,Allahabad Public School,SCHOOL,Uttar Pradesh,Allahabad,1989,Uttar Pradesh Board,True
+INST0094,Jabalpur Public School,SCHOOL,Telangana,Jabalpur,1953,Telangana Board,True
+INST0095,Bathinda Public School,SCHOOL,Bihar,Bathinda,1986,Bihar Board,True
+INST0096,Kottayam College,COLLEGE,Karnataka,Kottayam,2008,Kottayam University,True
+INST0097,Alwar Public School,SCHOOL,Rajasthan,Alwar,2014,Rajasthan Board,True
+INST0098,Kakinada Public School,SCHOOL,Haryana,Kakinada,2009,Haryana Board,True
+INST0099,Aurangabad Public School,SCHOOL,Delhi,Aurangabad,2018,Delhi Board,True
+INST0100,Latur University,UNIVERSITY,Kerala,Latur,2004,Latur University,True
