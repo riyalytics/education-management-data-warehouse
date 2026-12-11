@@ -1,0 +1,91 @@
+version: 2
+
+models:
+  - name: dim_student
+    description: Student dimension, SCD Type 2.
+    columns:
+      - name: student_sk
+        tests: [not_null, unique]
+      - name: student_id
+        tests: [not_null]
+      - name: is_current
+        tests: [not_null]
+
+  - name: dim_institution
+    columns:
+      - name: institution_sk
+        tests: [not_null, unique]
+      - name: institution_id
+        tests: [not_null, unique]
+      - name: institution_type
+        tests:
+          - accepted_values:
+              values: ['SCHOOL', 'COLLEGE', 'UNIVERSITY']
+
+  - name: dim_program
+    columns:
+      - name: program_sk
+        tests: [not_null, unique]
+
+  - name: dim_course
+    columns:
+      - name: course_sk
+        tests: [not_null, unique]
+
+  - name: dim_date
+    columns:
+      - name: date_sk
+        tests: [not_null, unique]
+      - name: date_day
+        tests: [not_null, unique]
+
+  - name: fact_enrolment
+    description: One row per course registration.
+    columns:
+      - name: enrolment_id
+        tests: [not_null, unique]
+      - name: student_sk
+        tests:
+          - relationships:
+              to: ref('dim_student')
+              field: student_sk
+      - name: course_sk
+        tests:
+          - relationships:
+              to: ref('dim_course')
+              field: course_sk
+
+  - name: fact_attendance
+    columns:
+      - name: attendance_id
+        tests: [not_null, unique]
+      - name: class_sk
+        tests:
+          - relationships:
+              to: ref('dim_class')
+              field: class_sk
+
+  - name: fact_exam_results
+    columns:
+      - name: exam_result_id
+        tests: [not_null, unique]
+      - name: course_sk
+        tests:
+          - relationships:
+              to: ref('dim_course')
+              field: course_sk
+
+  - name: fact_fee_transactions
+    columns:
+      - name: fee_transaction_id
+        tests: [not_null, unique]
+      - name: fee_type_sk
+        tests:
+          - relationships:
+              to: ref('dim_fee_type')
+              field: fee_type_sk
+
+  - name: fact_placements
+    columns:
+      - name: placement_id
+        tests: [not_null, unique]

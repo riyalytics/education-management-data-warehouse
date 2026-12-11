@@ -1,0 +1,170 @@
+version: 2
+
+sources:
+  - name: raw
+    description: >
+      Landing tables loaded 1:1 from the CSV extracts by
+      python/ingestion/loader.py. No business rules applied.
+    database: "{{ env_var('SNOWFLAKE_DATABASE', 'EDUCATION_DW_DEV') }}"
+    schema: RAW
+    loader: python.ingestion.loader
+    loaded_at_field: _loaded_at
+    freshness:
+      warn_after: {count: 24, period: hour}
+      error_after: {count: 72, period: hour}
+    tables:
+      - name: institutions
+        description: "RAW.INSTITUTIONS — source domain: institution"
+        columns:
+          - name: institution_id
+            tests: [not_null]
+      - name: campuses
+        description: "RAW.CAMPUSES — source domain: institution"
+        columns:
+          - name: campus_id
+            tests: [not_null]
+      - name: departments
+        description: "RAW.DEPARTMENTS — source domain: academic"
+        columns:
+          - name: department_id
+            tests: [not_null]
+      - name: programs
+        description: "RAW.PROGRAMS — source domain: academic"
+        columns:
+          - name: program_id
+            tests: [not_null]
+      - name: courses
+        description: "RAW.COURSES — source domain: academic"
+        columns:
+          - name: course_id
+            tests: [not_null]
+      - name: academic_years
+        description: "RAW.ACADEMIC_YEARS — source domain: academic"
+        columns:
+          - name: academic_year_id
+            tests: [not_null]
+      - name: terms
+        description: "RAW.TERMS — source domain: academic"
+        columns:
+          - name: term_id
+            tests: [not_null]
+      - name: students
+        description: "RAW.STUDENTS — source domain: student"
+        columns:
+          - name: student_id
+            tests: [not_null]
+      - name: guardians
+        description: "RAW.GUARDIANS — source domain: student"
+        columns:
+          - name: guardian_id
+            tests: [not_null]
+      - name: employees
+        description: "RAW.EMPLOYEES — source domain: hr"
+        columns:
+          - name: employee_id
+            tests: [not_null]
+      - name: companies
+        description: "RAW.COMPANIES — source domain: placements"
+        columns:
+          - name: company_id
+            tests: [not_null]
+      - name: suppliers
+        description: "RAW.SUPPLIERS — source domain: inventory"
+        columns:
+          - name: supplier_id
+            tests: [not_null]
+      - name: campaigns
+        description: "RAW.CAMPAIGNS — source domain: admissions"
+        columns:
+          - name: campaign_id
+            tests: [not_null]
+      - name: applications
+        description: "RAW.APPLICATIONS — source domain: admissions"
+        columns:
+          - name: application_id
+            tests: [not_null]
+      - name: classes
+        description: "RAW.CLASSES — source domain: academic"
+        columns:
+          - name: class_id
+            tests: [not_null]
+      - name: course_registrations
+        description: "RAW.COURSE_REGISTRATIONS — source domain: academic"
+        columns:
+          - name: enrolment_id
+            tests: [not_null]
+      - name: exam_schedule
+        description: "RAW.EXAM_SCHEDULE — source domain: examination"
+        columns:
+          - name: exam_id
+            tests: [not_null]
+      - name: exam_results
+        description: "RAW.EXAM_RESULTS — source domain: examination"
+        columns:
+          - name: exam_result_id
+            tests: [not_null]
+      - name: student_attendance
+        description: "RAW.STUDENT_ATTENDANCE — source domain: attendance"
+        columns:
+          - name: attendance_id
+            tests: [not_null]
+      - name: faculty_attendance
+        description: "RAW.FACULTY_ATTENDANCE — source domain: attendance"
+        columns:
+          - name: faculty_attendance_id
+            tests: [not_null]
+      - name: fee_structures
+        description: "RAW.FEE_STRUCTURES — source domain: finance"
+        columns:
+          - name: fee_structure_id
+            tests: [not_null]
+      - name: fee_transactions
+        description: "RAW.FEE_TRANSACTIONS — source domain: finance"
+        columns:
+          - name: fee_transaction_id
+            tests: [not_null]
+      - name: scholarships
+        description: "RAW.SCHOLARSHIPS — source domain: finance"
+        columns:
+          - name: scholarship_id
+            tests: [not_null]
+      - name: lms_activity
+        description: "RAW.LMS_ACTIVITY — source domain: lms"
+        columns:
+          - name: lms_activity_id
+            tests: [not_null]
+      - name: library_books
+        description: "RAW.LIBRARY_BOOKS — source domain: library"
+        columns:
+          - name: book_id
+            tests: [not_null]
+      - name: library_transactions
+        description: "RAW.LIBRARY_TRANSACTIONS — source domain: library"
+        columns:
+          - name: library_transaction_id
+            tests: [not_null]
+      - name: inventory_items
+        description: "RAW.INVENTORY_ITEMS — source domain: inventory"
+        columns:
+          - name: item_id
+            tests: [not_null]
+      - name: inventory_movements
+        description: "RAW.INVENTORY_MOVEMENTS — source domain: inventory"
+        columns:
+          - name: movement_id
+            tests: [not_null]
+      - name: hostel_allocations
+        description: "RAW.HOSTEL_ALLOCATIONS — source domain: placements"
+        columns:
+          - name: hostel_allocation_id
+            tests: [not_null]
+      - name: transport_allocations
+        description: "RAW.TRANSPORT_ALLOCATIONS — source domain: placements"
+        columns:
+          - name: transport_allocation_id
+            tests: [not_null]
+      - name: placement_applications
+        description: "RAW.PLACEMENT_APPLICATIONS — source domain: placements"
+        columns:
+          - name: placement_id
+            tests: [not_null]
