@@ -1,0 +1,37 @@
+-- =====================================================================
+-- EMADW | Dynamic data masking and column-level security
+-- Student PII is masked for anyone below EMADW_ANALYST.
+-- Requires Enterprise Edition for masking policies; on Standard the
+-- statements are documented but will not execute.
+-- =====================================================================
+USE ROLE ACCOUNTADMIN;
+USE DATABASE EDUCATION_DW_DEV;
+USE SCHEMA RAW;
+
+CREATE OR REPLACE MASKING POLICY MASK_EMAIL AS (val STRING) RETURNS STRING ->
+    CASE
+        WHEN CURRENT_ROLE() IN ('EMADW_ADMIN', 'EMADW_ENGINEER', 'ACCOUNTADMIN')
+            THEN val
+        ELSE REGEXP_REPLACE(val, '^[^@]+', '***')
+    END;
+
+CREATE OR REPLACE MASKING POLICY MASK_PHONE AS (val STRING) RETURNS STRING ->
+    CASE
+        WHEN CURRENT_ROLE() IN ('EMADW_ADMIN', 'EMADW_ENGINEER', 'ACCOUNTADMIN')
+            THEN val
+        ELSE 'XXXXXXXXXX'
+    END;
+
+CREATE OR REPLACE MASKING POLICY MASK_DOB AS (val DATE) RETURNS DATE ->
+    CASE
+        WHEN CURRENT_ROLE() IN ('EMADW_ADMIN', 'EMADW_ENGINEER', 'ACCOUNTADMIN')
+            THEN val
+        ELSE DATE_FROM_PARTS(1900, 1, 1)
+    END;
+
+-- Apply to the student PII columns
+ALTER TABLE IF EXISTS RAW.STUDENTS MODIFY COLUMN email  SET MASKING POLICY MASK_EMAIL;
+ALTER TABLE IF EXISTS RAW.STUDENTS MODIFY COLUMN phone  SET MASKING POLICY MASK_PHONE;
+ALTER TABLE IF EXISTS RAW.STUDENTS MODIFY COLUMN date_of_birth SET MASKING POLICY MASK_DOB;
+ALTER TABLE IF EXISTS RAW.GUARDIANS MODIFY COLUMN phone SET MASKING POLICY MASK_PHONE;
+ALTER TABLE IF EXISTS RAW.GUARDIANS MODIFY COLUMN email SET MASKING POLICY MASK_EMAIL;
